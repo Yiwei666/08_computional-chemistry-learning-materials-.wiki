@@ -58,8 +58,10 @@ As an overall measure of the crystal cohesion, we define the total BO (TBO) to b
 
 [Figure S3](https://www.nature.com/articles/srep07332#MOESM1) displays the plots of BO versus BL and the percentage contribution from different types of bonds to the TBO for all 20 crystals. In group a, Belite (a.1) and Alite (a.2), contain only Q0 silicates. The Si-O bonds have a narrow BO distribution centered at ~0.27 with BL centered at ~1.65 Å. The much weaker Ca-O bonds exhibit a larger BO and BL dispersion ranging from 0.02 to 0.10 and 2.[25](https://www.nature.com/articles/srep07332#ref-CR25) Å to 3.50 Å, respectively. The Ca-O bonds in Belite have almost evenly spread BO and BL, while those in Alite show some clustering between 2.27 Å to 2.55 Å. These BO and BL distributions clearly explain why the strong and considerably sharper Si-O peaks dominate the experimental vibrational spectroscopic analyses of these minerals in contrast to the broad and weaker peaks associated with Ca-O bonds25,[26](https://www.nature.com/articles/srep07332#ref-CR26). It is noteworthy that in Portlandite (a.3) the BO for Ca-O bonds (0.223 with a BL of 2.381 Å) is much stronger than the Ca-O bonds in the above CS crystals and all other CSH crystals.
 
+We propose the total bond order density (TBOD) as an accurate quantum mechanical metric to classify the CSH crystals that provides far deeper insight to cohesion and strength of these materials.
 
-### 5. We propose the total bond order density (TBOD) as an accurate quantum mechanical metric to classify the CSH crystals that provides far deeper insight to cohesion and strength of these materials.
+
+### 5. Influence of aluminum on structural properties of iron-polyphosphate glasses
 
 - https://doi.org/10.1016/j.ceramint.2020.04.250
 
