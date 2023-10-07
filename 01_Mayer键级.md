@@ -46,6 +46,17 @@ Further bonding information on (As2S5)n clusters were studied by measuring their
 Building on the discussion of the bonding features of various clusters, the increase of S molar ratio would induce the formation of S multimers exteriorly interacting with the As‒S clusters. This sufficiently verifies the above opinion on which the stable structure of (As2S5)n (n = 1–8) is S multimers-covering-(As2S3)n (n = 1–8) structure. The effect of this configuration on the stability of [As compound](https://www.sciencedirect.com/topics/earth-and-planetary-sciences/arsenic-compound) has also been investigated.
 
 
+### 4. Quantum Mechanical Metric for Internal Cohesion in Cement Crystals
+
+- https://www.nature.com/articles/srep07332
+
+We find the total bond order density (TBOD) as the ideal overall metric for assessing crystal cohesion of these complex materials and should replace conventional measures such as Ca:Si ratio. A rarely known orthorhombic phase Suolunite is found to have higher cohesion (TBOD) in comparison to Jennite and Tobermorite, which are considered the backbone of hydrated Portland cement.
+
+The bond order (BO) between each pair of atoms represents the quantitative measure of the bond stiffness and strength[22](https://www.nature.com/articles/srep07332#ref-CR22). They are important in revealing the origin of internal cohesion in the CSH crystals. We obtain the BO values between every pair of atoms in the crystal using the first-principles orthogonalized linear combination of atomic orbitals (OLCAO) method[23](https://www.nature.com/articles/srep07332#ref-CR23) (see Method Section and [Supplementary Information](https://www.nature.com/articles/srep07332#MOESM1) for details). [Figure 2](https://www.nature.com/articles/srep07332#Fig2) shows the BO vs bond length (BL) distributions for four representative CSH crystals from each group (a: alite, b: afwillite, c: suolunite and d: jennite).
+
+As an overall measure of the crystal cohesion, we define the total BO (TBO) to be the sum of individual BO values and the total bond order density (TBOD) as the TBO normalized by the crystal volume.
+
+[Figure S3](https://www.nature.com/articles/srep07332#MOESM1) displays the plots of BO versus BL and the percentage contribution from different types of bonds to the TBO for all 20 crystals. In group a, Belite (a.1) and Alite (a.2), contain only Q0 silicates. The Si-O bonds have a narrow BO distribution centered at ~0.27 with BL centered at ~1.65 Å. The much weaker Ca-O bonds exhibit a larger BO and BL dispersion ranging from 0.02 to 0.10 and 2.[25](https://www.nature.com/articles/srep07332#ref-CR25) Å to 3.50 Å, respectively. The Ca-O bonds in Belite have almost evenly spread BO and BL, while those in Alite show some clustering between 2.27 Å to 2.55 Å. These BO and BL distributions clearly explain why the strong and considerably sharper Si-O peaks dominate the experimental vibrational spectroscopic analyses of these minerals in contrast to the broad and weaker peaks associated with Ca-O bonds25,[26](https://www.nature.com/articles/srep07332#ref-CR26). It is noteworthy that in Portlandite (a.3) the BO for Ca-O bonds (0.223 with a BL of 2.381 Å) is much stronger than the Ca-O bonds in the above CS crystals and all other CSH crystals.
 
 
 
