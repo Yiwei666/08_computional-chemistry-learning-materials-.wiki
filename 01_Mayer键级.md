@@ -25,6 +25,17 @@ For a more detailed picture of interatomic bonding and the contribution to TBOD 
 
 The plots show that Si-O pairs are strongly bonded (covalent bond) with higher BO values than the weakly bonded Na-O pairs (mostly ionic bond). The pie charts in Fig. 7 illustrate the contribution to TBOD from Si-O, Na-O, O-O, Si-Si, and Na-Na pairs. With increasing Na2O content, Si-O contribution decreases while Na-O contribution increases. In high alkali oxide-containing glass (x > 0.4), contributions from Na-Na, Si-Si, and O-O pairs also come into play, but their values are negligibly small.
 
+**V. CONCLUSIONS**
+
+The compositional dependence of the electronic structures and physical properties of the sodium silicate glasses are successfully explored using the accurate AIMD technique for structural modeling and the ab initio OLCAO method for properties calculation. We have introduced the concept of total bond order density (TBOD) to analyze interatomic bonding and internal cohesion in a complex glass, going beyond traditional geometric analysis. Our simulated glass structures are validated by comparing findings with available experimental results.
+
+The doping of sodium in silica glass disrupts network connectivity, converting bridging oxygen to non-bridging oxygen. The doped sodium ion resides at the interstices created by the network breakup, leading to changes in bond length and bond angle distribution. In the series, mass density and refractive index increase with rising Na content, while TBOD and bandgap decrease nonlinearly. Na and Si ions lose charge to O atoms.
+
+Young’s modulus and shear modulus values decrease with increasing x, while the bulk modulus initially decreases and then increases at x=0.3. The increased Na content makes the glass more ductile.
+
+This study's scope can be extended to investigate the mixed alkali effect and chemical strengthening in silica glass. Similar ab initio modeling can be applied to study alkali silicate glass surfaces and the solvation effect on the glass surface. For such complex systems, the use of ab initio methods and larger models is crucial. The presented results for sodium silicate glass demonstrate the feasibility of such calculations, offering deeper insights into the intriguing ion exchange phenomena of potassium and sodium in sodium aluminosilicate glass. Ongoing studies will explore these aspects further and will be reported at a later time.
+
+
 
 
 
