@@ -1,6 +1,6 @@
 # Mayer键级
 
-1. Effect of metallic magnesium on enhanced specific heat capacity of chloride molten salts for solar thermal storage applications
+1. **Effect of metallic magnesium on enhanced specific heat capacity of chloride molten salts for solar thermal storage applications**
 - https://doi.org/10.1016/j.solmat.2022.111658
 
 **3.1. Bonding characteristics of the Mg/chlorides**
