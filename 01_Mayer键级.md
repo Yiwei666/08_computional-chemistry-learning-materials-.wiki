@@ -1,6 +1,6 @@
 # Mayer键级
 
-1. **Effect of metallic magnesium on enhanced specific heat capacity of chloride molten salts for solar thermal storage applications**
+### 1. Effect of metallic magnesium on enhanced specific heat capacity of chloride molten salts for solar thermal storage applications
 - https://doi.org/10.1016/j.solmat.2022.111658
 
 **3.1. Bonding characteristics of the Mg/chlorides**
@@ -13,6 +13,17 @@ A theoretical study using ab-initio molecular dynamics simulations has been done
 
 
 
+
+### 2. Electronic structures and physical properties of Na2O doped silicate glass
+- https://doi.org/10.1063/1.4987033
+
+The Bond Order (BO) value characterizes the strength and nature of interatomic bonding in a material. It depends not only on the Bond Length (BL) of the bonded atoms but also on the local environment around them. The sum of all BO values gives the total bond order (TBO). When we divide the TBO value by the volume of the cell, the resulting quantity is the total bond order density (TBOD), which is a quantum mechanical metric to represent the strength and internal cohesion of a material. [80,81]
+
+Figure 7(h) shows the calculated TBOD in our models as a function of x. The addition of sodium oxide depolymerizes the silica network and reduces the covalent character of bonding, resulting in the decrease of TBOD. Moreover, the addition of Na2O to silica glass causes a decrease in the Si-O bond strength value, [82] resulting in a decrease in the Total Bond Order Density (TBOD) value with increasing alkali oxide content.
+
+For a more detailed picture of interatomic bonding and the contribution to TBOD from different bonded atomic pairs in our glass models, Figs. 7(a)–7(g) display scattered plots of calculated Bond Order (BO) vs Bond Length (BL) for all pairs. This provides a vivid display of the distributions of bond strength and atomic separations in multi-component glasses, achievable only with ab initio quantum mechanical calculations.
+
+The plots show that Si-O pairs are strongly bonded (covalent bond) with higher BO values than the weakly bonded Na-O pairs (mostly ionic bond). The pie charts in Fig. 7 illustrate the contribution to TBOD from Si-O, Na-O, O-O, Si-Si, and Na-Na pairs. With increasing Na2O content, Si-O contribution decreases while Na-O contribution increases. In high alkali oxide-containing glass (x > 0.4), contributions from Na-Na, Si-Si, and O-O pairs also come into play, but their values are negligibly small.
 
 
 
