@@ -122,7 +122,13 @@ Analysing the bond order results we observed some regularities, concerning [PO4]
 As a basis of our discussion, we decided to use Mayer's bond order analysis which proved to be a useful tool in the glass sanetwork description in place of the simple geometrical considerations based on cut-off radius. The analysis gives the possibility to consider only interacting atoms in the coordination sphere. Thus, it can be especially useful in case of modifier atoms where proper determination of coordination sphere radius can be difficult. The analysis together with the electron localization function showed the covalent interaction between oxygen atoms in the phosphate network. The interaction spreads across the whole phosphate part of the network.
 
 
+### 8. Ab-initio molecular dynamics calculation on microstructures and thermophysical properties of NaCl–CaCl2–MgCl2 for concentrating solar power
 
+- https://doi.org/10.1016/j.solmat.2020.110696
+
+**3.1. Bonding characteristics of the ternary chlorides**
+
+The Mayer bond order is useful in bonding analysis using semi-empirical computational methods, which can obtain the [strength](https://www.sciencedirect.com/topics/materials-science/mechanical-strength) and nature of the bonding characteristics [[38](https://www.sciencedirect.com/science/article/pii/S0927024820302956#bib38)]. The averaged bond lengths and corresponding Mayer bond orders of the ternary chloride molten salt are shown in [Fig. 2](https://www.sciencedirect.com/science/article/pii/S0927024820302956#fig2). And the average values were calculated from the distances and Mayer bond orders of ion pairs within their first coordination shells. The Mayer bond orders of ion pairs decrease with the increase of averaged bond lengths, while the Mayer bond orders of cation-cation ion pairs are nearly 0. The Mg2+-Cl- pair has the minimum bond lengths of 2.51–2.66 Å and the corresponding Mayer bond orders of 0.19–0.13. The interaction between cation-chlorine ion pairs is much higher than that of cation-cation ion pairs, and there is almost no bonding between cations. It indicates that local coordination structures in the NaCl–CaCl2–MgCl2 ternary molten salt are formed by -Cl--M-Cl-- (M = Na+, Ca2+ or Mg2+) bridges.
 
 
 
