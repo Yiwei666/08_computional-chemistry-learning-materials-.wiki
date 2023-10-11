@@ -7,3 +7,27 @@
 
 The Pearson correlation coefficient is widely used to measure the degree of correlation between two variables; it is a linear correlation coefficient. The range of correlation coefficient is from –1 to 1, where greater than 0 represents a positive correlation, and less than 0 represents a negative correlation. The Pearson correlation coefficient can be expressed by the absolute value of R, where |R| < 0.3 represents a weak correlation, 0.3 < |R| < 0.5 represents a low correlation, 0.5 < |R| < 0.8 represents a moderate correlation, and 0.8 < |R| <1 represents a high correlation.
 The lighter the color of the heatmap, the higher the negative correlation, and the darker the color of the heatmap, the higher the positive correlation. As seen in [Figure 5](https://www.mdpi.com/2075-4701/13/2/288#fig_body_display_metals-13-00288-f005), the Pearson correlation coefficients among 45 parameters were highly correlated, and the information redundancy between the parameters was also high (due to the limitation of drawing, the order of the 45 parameters in [Figure 5](https://www.mdpi.com/2075-4701/13/2/288#fig_body_display_metals-13-00288-f005) is the same as that in [Table 1](https://www.mdpi.com/2075-4701/13/2/288#table_body_display_metals-13-00288-t001)). In addition, coal consumption (CC), coal ratio (CLR), and sinter consumption (SC) were all positively correlated with hot metal sulfur content. This shows that the increase in sulfur-containing items, of which the main sources are sinter and coal, increased the sulfur content during the production process in the blast furnace. This finally led to the increase in sulfur content in hot metal. The oxygen enrichment rate (OER) was negatively related to the sulfur content in the hot metal; this shows that when the oxygen concentration was increased appropriately, the sulfur content in the hot metal was reduced. An Xiu-we [[25](https://www.mdpi.com/2075-4701/13/2/288#B25-metals-13-00288)] found that the content of sulfur in the dripping iron of an oxygen blast furnace was much lower than that of a conventional blast furnace. This was due to the desulfurization capacity of the oxygen blast furnace slag being improved, thus reducing the sulfur content in the hot metal.
+
+
+### 2. An explainable machine learning model to predict and elucidate the compressive behavior of high-performance concrete
+
+- https://doi.org/10.1016/j.rineng.2021.100245
+
+**4. Description of available data**
+
+The names of variables in the dataset and their respective statistical descriptions are listed in [Table 1](https://www.sciencedirect.com/science/article/pii/S2590123021000463#tbl1). Five engineered variables listed in [Table 2](https://www.sciencedirect.com/science/article/pii/S2590123021000463#tbl2) are also included in the model. Henceforth all the variables will be referred by their ID provided in [Table 1](https://www.sciencedirect.com/science/article/pii/S2590123021000463#tbl1), [Table 2](https://www.sciencedirect.com/science/article/pii/S2590123021000463#tbl2) instead of their long names. The feature vector x for the predictive model are C, BFS, FASH, W, SP, CA, FA, AGE, W/B, BFS/W, FASH/W, CA/B, CA/FA and the target vector y is HPCCS.
+
+The statistical correlations between the features (x) and the target (y) are shown in [Fig. 3](https://www.sciencedirect.com/science/article/pii/S2590123021000463#fig3). This shows that the engineered features W/B and CA/B have the strongest correlation (r) of −0.62 and −0.56, respectively, with the HPCCS - suggesting that HPCCS increases as the W/B and CA/B ratios decrease. C has a moderate correlation (r) of 0.5 with the HPCCS indicating that the effect of C on the HPCCS is being impacted by other supplementary binders. Besides, there is some weak correlation (r) of 0.37 and 0.33, respectively, between SP and AGE with the HPCCS.
+
+Although statistical correlations are beneficial for preliminary data analysis, they do not capture the combinatorial non-linear dependencies between the multivariate x and y that are extremely important in ML-based studies. Such information is critical to strategically create novel HPCs based on different constraints such as material availability, time, cost, and compressive strength requirements for various civil and construction projects. Therefore, we have adopted a game-theoretic approach to understanding the profound non-linear dependencies & interactions between the features and the HPCCS based on the predictions from the ML models.
+
+
+
+
+
+
+
+
+
+
+
