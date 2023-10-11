@@ -21,7 +21,13 @@ The statistical correlations between the features (x) and the target (y) are sho
 
 Although statistical correlations are beneficial for preliminary data analysis, they do not capture the combinatorial non-linear dependencies between the multivariate x and y that are extremely important in ML-based studies. Such information is critical to strategically create novel HPCs based on different constraints such as material availability, time, cost, and compressive strength requirements for various civil and construction projects. Therefore, we have adopted a game-theoretic approach to understanding the profound non-linear dependencies & interactions between the features and the HPCCS based on the predictions from the ML models.
 
+### 3. Research on predicting compressive strength of magnesium silicate hydrate cement based on machine learning
 
+- https://doi.org/10.1016/j.conbuildmat.2023.133412
+
+In the analysis of ML modeling, it is necessary to examine the linear relationship among various parameter indicators. If a significant linear relationship exists between the feature parameters, it has a substantial detrimental impact on the predictive accuracy of the ML model. The [Pearson](https://www.sciencedirect.com/topics/engineering/pearsons-linear-correlation-coefficient) correlation coefficient (PCC) is widely used to assess the correlation between parametric indicators. The specific calculation method is shown in [section 3.2](https://www.sciencedirect.com/science/article/pii/S095006182303129X#s0065). A PCC value approaching 1 or −1 indicates a stronger linear relationship between the variables.
+
+[Fig. 4](https://www.sciencedirect.com/science/article/pii/S095006182303129X#f0020) depicted PCC values among various input variables as well as between the input variables and the output variable. It was observed that the majority of PCC values between input variables were below 0.4, suggesting a lack of significant multicollinearity among the variables that could have influenced the predictive outcomes. Further analysis of the linear relationship between input variables and the output variable revealed a notably significant correlation between the compressive strength of MSCH and the curing age, with a PCC value of 0.47. In contrast, the correlation with other feature parameters was relatively weaker.
 
 
 
