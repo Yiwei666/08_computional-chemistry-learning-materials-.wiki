@@ -1,5 +1,7 @@
 
+### 1. Predictive Modeling of the Hot Metal Sulfur Content in a Blast Furnace Based on Machine Learning
 
+- https://doi.org/10.3390/met13020288
 
 **4.3.1. Correlation Analysis**
 
