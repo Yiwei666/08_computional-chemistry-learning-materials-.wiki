@@ -30,7 +30,7 @@ In the analysis of ML modeling, it is necessary to examine the linear relationsh
 [Fig. 4](https://www.sciencedirect.com/science/article/pii/S095006182303129X#f0020) depicted PCC values among various input variables as well as between the input variables and the output variable. It was observed that the majority of PCC values between input variables were below 0.4, suggesting a lack of significant multicollinearity among the variables that could have influenced the predictive outcomes. Further analysis of the linear relationship between input variables and the output variable revealed a notably significant correlation between the compressive strength of MSCH and the curing age, with a PCC value of 0.47. In contrast, the correlation with other feature parameters was relatively weaker.
 
 
-4. **Carbon in the deep upper mantle and transition zone under reduced conditions: Insights from high-pressure experiments and machine learning models**
+### 4. Carbon in the deep upper mantle and transition zone under reduced conditions: Insights from high-pressure experiments and machine learning models
 
 - https://doi.org/10.1016/j.gca.2022.06.007
 
