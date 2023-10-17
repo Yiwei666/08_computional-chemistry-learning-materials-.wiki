@@ -32,7 +32,8 @@ The charge distribution of doped and undoped sulfur and the Bader charge of sulf
 
 - https://doi.org/10.1016/j.ijhydene.2011.05.038
 
-6. Chemical bonding
+**6. Chemical bonding**
+
 The α- and β-CaB2H2 exhibit similar features and in view of that we have only documented the charge density and ELF plots for β-CaB2H2. [Fig. 7](https://www.sciencedirect.com/science/article/pii/S0360319911011979#fig7) and b show the charge density distribution at the Ca, B, and H sites, from which it is evident that the highest charge density resides in the immediate vicinity of the nuclei. Further, the spherical charge distribution shows that the bonding interactions between Ca–H and Ca–B have predominantly ionic character. On the other hand, in the interactions between B–H and B–B are predominantly directional characters. The substantial difference in the electronegativity between Ca and B/H suggests the presence of strong ionic character (i.e., the Ca valence electrons transferred to the H/B sites) and the small difference in the electronegativity between B and H suggests the presence of strong covalent character.
 
 
