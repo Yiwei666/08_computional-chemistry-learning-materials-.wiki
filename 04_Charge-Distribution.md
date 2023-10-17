@@ -17,6 +17,8 @@ Bader charge analysis was conducted to quantify the chemical state of each atom 
 
 ### 2. Comparison of desulfurization mechanism in liquid CaO-SiO2 and MnO-SiO2: An ab initio molecular dynamics simulation
 
+- https://doi.org/10.1016/j.jallcom.2021.163008
+
 **3.3. Bader charge of oxygen in molten CaO-SiO2 and MnO-SiO2 silicates**
 
 To explore the effect of the two system structures on desulfurization, the bonding situation and the Bader charge of oxygen atoms in the structure before and after sulfur doping was further analyzed.
