@@ -2,6 +2,7 @@
 - charge distribution 
 - electron density 
 - electron distribution
+- bond strength & electron density
 
 
 ### 1. An Ab Initio Molecular Dynamics Simulation of Liquid FeO–SiO2 Silicate System with Sulfur Dissolving
