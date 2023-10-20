@@ -2,7 +2,7 @@
 
 - https://doi.org/10.1063/1.458517
 
-**abstract**
+**ABSTRACT**
 
 We introduce in this work a new approach to the identification of localized electronic groupsin atomic and molecular systems. Our approach is based on local behavior of the Hartree-Fockparallel-spin pair probability and is completely independent of unitary orbital transformations.We derive a simple electron localization function”(ELF) which easily reveals atomic shellstructure and core, binding, and lone electron pairs in simple molecular systems as well.  
 
