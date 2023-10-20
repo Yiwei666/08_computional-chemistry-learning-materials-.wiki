@@ -1,5 +1,16 @@
+### 1. A simple measure of electron localization in atomic and molecular systems  （1990，first propose ELF）
 
-### 1. ELF: The Electron Localization Function
+- https://doi.org/10.1063/1.458517
+
+
+
+
+
+
+
+
+
+### 2. ELF: The Electron Localization Function (1997,review)
 
 -  https://doi.org/10.1002/anie.199718081
 
