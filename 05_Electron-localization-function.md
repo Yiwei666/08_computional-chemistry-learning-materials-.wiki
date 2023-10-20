@@ -5,7 +5,7 @@
 
 **2.1. Covalent versus Ionic**
 
-The division of chemical bonds into homopolar or primarily ionic bonds has proven to be very useful in the language and comprehension of chemistry. Naturally, the ideal covalent bond is simply defined in element-element bonds, but strictly speaking, only when the surroundings of both bonding partners are identical. The ideal ionic bond with complete charge transfer does not exist. In general, a bonding interaction intermediate to ionic and covalent bonds is observed: a polar bond. [46]
+The division of chemical bonds into homopolar or primarily ionic bonds has proven to be very useful in the language and comprehension of chemistry. Naturally, the ideal covalent bond is simply defined in element-element bonds, but strictly speaking, only when the surroundings of both bonding partners are identical. The ideal ionic bond with complete charge transfer does not exist. In general, **a bonding interaction intermediate to ionic and covalent bonds is observed: a polar bond. [46]**
 
 The definition of the range of influence for ELF attractors permits a new formulation of ionicity in which the delimitation and mutual significance of covalent and ionic parts are simplified. [47] First, a qualitative impression is gained upon analyzing the form of the attractors. If they are more spherically distributed around the cores, either a more ionic or a van der Waals interaction is present. If the covalency of a bond increases, the migration of the attractor becomes more distinctive between the centers until a totally symmetric topology is achieved in the ideal covalent case. The position of the attractor between the centers can quantitatively be used to define the extent of polarity of a chemical bond. [1481]
 
