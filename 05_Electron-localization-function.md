@@ -37,3 +37,30 @@ The definition of the range of influence for ELF attractors permits a new formul
 As long as the attractor lies on the line connecting the cores and can be separated from the cores themselves by a trajectory, and the attractor does not circumscribe the core, a situation is reached that is usually described as polar covalency. An ionic formulation is suitable if the attractor is close to the core region of one of the atoms and no longer on the connecting line. One must take into account that no clear separation is possible.
 
 The combination of the division of the electron density according to Bader [izl] and ELF in domains (WBs) is a second way for a complete quantitative description of the chemical bond. The actual charges of the atoms can be determined by the partition of the density in ranges of atomic influence. The covalent contribution of the bond is obtained by the number of electrons in the mutually shared electronic range of influence and attractor (partition of ELF). This is illustrated in Section 42 with the results of calculations on several intermetallic phases.
+
+### 3. First-principles study on microstructure of CaO-Al2O3-B2O3 slag
+
+- https://doi.org/10.1016/j.molliq.2022.120738
+
+The electron localization function (ELF) was widely used in the description of chemical bonds between atoms [[42]](https://www.sciencedirect.com/science/article/pii/S0167732222022772#b0210), [[43]](https://www.sciencedirect.com/science/article/pii/S0167732222022772#b0215), [[44]](https://www.sciencedirect.com/science/article/pii/S0167732222022772#b0220). In the fourth stage of No.3, the ELF of each atom at 1447 fs was shown in [Fig. 6](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0030). Three main states of O acted in high temperature slag, namely Onb (O1 and O2 shown in [Fig. 6](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0030) (a)-(b)), Ob (O7 and O13 shown in [Fig. 6](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0030)(c)-(d)) and Ot (O5 and O10 shown in [Fig. 6](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0030)(e)-(h)). Among them, the electron of Ca tightly localized around the [atomic nucleus](https://www.sciencedirect.com/topics/chemistry/atomic-nuclei), forming a regular spherical, indicated that Ca and O existed in the form of [ionic bond](https://www.sciencedirect.com/topics/chemistry/ionic-bonding). Nevertheless, electrons around B and Al nuclei disappeared, but all were localized around O. Moreover, the ELF of O atom formed a unregular sphere, but extended from O to B or Al, formed a small synapse. This indicated that there was neither ionic bond nor [covalent bond](https://www.sciencedirect.com/topics/chemistry/covalent-bond) between B or Al and O, but a charge-transfer bond [[45]](https://www.sciencedirect.com/science/article/pii/S0167732222022772#b0225), [[46]](https://www.sciencedirect.com/science/article/pii/S0167732222022772#b0230), [[47]](https://www.sciencedirect.com/science/article/pii/S0167732222022772#b0235).
+
+In order to further explain the evolution of BIII to BIV, the ELFs ([Fig. 10](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0050)) of B2, O5 and O8 and the change of Bader charge of related atoms ([Table 4](https://www.sciencedirect.com/science/article/pii/S0167732222022772#t0020)) at 1437 fs, 1447 fs, 1457 fs, 1467 fs and 1477 fs were analyzed. It can be seen that, with O5 approached B2, O5 first interacted with the BIII electron cloud and then formed BIV with stable electron cloud. The charge transfer process was that O5 distributed the charge to O6, O7 and O8 which was originally coordinated with B2. The charge redistribution occurred after atoms bonded stably. At 1477 fs, O5 was Ot, so the Bader charge of O5 was larger. In addition, a stable electronic cloud connection was formed between the B-O bonds, which was beneficial to the stability of the B-O network structure.
+
+In order to further explain the evolution of AlⅣ, AlⅤ and AlⅥ, the ELFs ([Fig. 13](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0065)) and the change of Bader charge ([Table 5](https://www.sciencedirect.com/science/article/pii/S0167732222022772#t0025)) were analyzed. As shown in [Fig. 13](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0065), there were few electron cloud connections between each O atom bonded with Al ([Fig. 13](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0065), 855 fs, 925 fs, 969 fs and 1009 fs), indicated that the structural stability of Al-O was worse than that of B-O, which would be the essential reason for Al2O3 being amphoteric oxide. In the bonded process of Al3-O8 and Al3-O11, respectively, as shown in [Fig. 13](https://www.sciencedirect.com/science/article/pii/S0167732222022772#f0065) at 865 fs and 979 fs, O8 and O11 exchanged charge with the original O in AlIV and AlV, respectively, so that the concentration of electron cloud between O atoms increases, and the electron cloud connection between O atoms bonded with Al was formed dynamically, and disappeared after stable bonded. In addition, from the Bader charge shown in [Table 5](https://www.sciencedirect.com/science/article/pii/S0167732222022772#t0025), O8 obtained charge with change from AlIV to AlV, while O11 lost charge as transformation from AlV to AlVI, and other O atomic charge were in a dynamic equilibrium state. Overall, the structural stability of AlV and AlVI was poor, resulting that the structural transformation was easy occurrence. Therefore, the existence of AlV and AlVI in slag was beneficial to the depolymerization of slag, and the basic depolymerization of amphoteric oxide Al2O3 was better.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
