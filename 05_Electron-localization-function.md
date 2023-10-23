@@ -60,6 +60,12 @@ We scrutinize the ELF contours in the elemental Li layer in [Figure ](https://pu
 Some of ELF plots for the other structures we found are shown later, but others are shown in the [SI](https://pubs.acs.org/doi/suppl/10.1021/jacs.6b09067/suppl_file/ja6b09067_si_001.pdf). Briefly, we found that by the ELF criterion there is localization of electrons off the atoms in all the predicted Li4N structures, including the segregated Li4N and amorphous Li4N structures. In the [SI](https://pubs.acs.org/doi/suppl/10.1021/jacs.6b09067/suppl_file/ja6b09067_si_001.pdf) we discuss the ELF plots for S3, the most stable Li4N structure found in this study. It shows features similar to those exhibited in [Figure ](https://pubs.acs.org/doi/10.1021/jacs.6b09067#fig7)[7](https://pubs.acs.org/doi/10.1021/jacs.6b09067#fig7)—at the boundary between the Li layer and c-Li3N layer, there are signs of localization in the form of ELF attractors.
 
 
+### 5. First-principles study of the surface of silica and sodium silicate glasses
+
+- https://doi.org/10.1103/PhysRevB.103.184201
+
+
+
 
 
 
