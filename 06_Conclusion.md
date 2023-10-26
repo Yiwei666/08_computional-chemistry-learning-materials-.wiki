@@ -209,4 +209,30 @@ The structural evolution process between AlIV, AlV and AlVI was also accompanied
 We have investigated (K,Li)Cl and (K,Na)Cl mixtures with five different compositions and at three different temperatures and compared our computational results with experimental data where available. In most cases, our computational results, from ab initio molecular dynamics, are consistently in better agreement with experimental measurements than those classical molecular dynamics. Most of the physicochemical properties of the mixtures depend on composition and temperature. Properties, such as the atomic charges, show some degree of additive behavior, while others, including ionic conductivity, show negative deviations from additivity. The primary reasons for this difference can be traced to the ability of ab initio molecular dynamics to account for both [polarizability](https://www.sciencedirect.com/topics/chemistry/polarizability) of ions as well as the charge fluctuations that accompany change in coordination environments. In studying the mixing properties of the salts, we found that it is mainly driven by entropy and that, KCl and LiCl mix better than KCl and NaCl. This study provides the first systematic ab initio insights into molten salt mixture systems. It also confirms the power of the theoretical approaches adopted to provide insights and enrich missing data for the predictions of [thermal properties](https://www.sciencedirect.com/topics/physics-and-astronomy/thermodynamic-properties) that are difficult to measure.
 
 
-### 17. 
+### 17. Comparison of desulfurization mechanism in liquid CaO-SiO2 and MnO-SiO2: An ab initio molecular dynamics simulation
+
+- https://doi.org/10.1016/j.jallcom.2021.163008
+
+4. Conclusions
+
+In this work, we explored the application of AIMD calculations on predicting slags’ structure, charge distribution and the sulfur dissolution mechanism. A comparative study of liquid CaO-SiO2 and MnO-SiO2. was conducted, which would be ready to be extended to other systems. After melting the solid CaO-SiO2 and MnO-SiO2., the structural features and charge distribution of the two systems are calculated under 2000 K. Subsequently, further calculations were made for the sulfur-doped system. The main conclusions are as follows:
+1.
+Both liquid CaO-SiO2 and MnO-SiO2 are composed of Si-O and Ca-O/Mn-O units. Among them, Si-O has a strong polar bond while Ca-O and Mn-O show ionicity, and Mn-O has weaker ionicity than Ca-O. A small amount of Mn-Mn clusters are found in liquid MnO-SiO2.
+
+2.
+Charge analysis depicts that there is less charge around Ca, while there are relatively more charges around Mn. Bader charge analysis shows that the valence of oxygen in the MnO-SiO2 slag is widely distributed within the range from − 1.7 e~− 0.8 e, and that of oxygen in CaO-SiO2 is − 1.7 e~− 1.4 e. The Bader charge of Ca and Mn atoms are distributed between 1.5 and 1.7e and 0.6–1.6e, while Si is mainly concentrated around 3e.
+
+3.
+Sulfur doping calculations show that S forms a stable bonding structure with Mn atoms when incorporated into the liquid MnO-SiO2, and the Si–S bond is hardly found in the S-doped MnO-SiO2 silicate. However, in the CaO-SiO2 system, the S atom does not undergo rapid bond transitions, tends to form Si-S-Ca bonding structures.
+
+4.
+The uneven distribution of charge in MnO-SiO2 system can affect the transformation of oxygen types, resulting in the decrease of bridged oxygen and the increase of non-bridged oxygen during desulphurization. However, there is no charge effect in CaO-SiO2 system, and the non-bridged oxygen will be consumed in the desulfurization process, resulting in the decrease of non-bridged oxygen and the increase of bridged oxygen.
+
+
+### 18. An Ab Initio Molecular Dynamics Simulation of Liquid FeO–SiO2 Silicate System with Sulfur Dissolving
+
+- https://doi.org/10.1007/s11663-021-02263-x
+
+Conclusions
+
+In this work, we explored the application of AIMD calculations on predicting silicates’ chemical properties and explaining the desulfurization mechanism of them. Liquid FeO·SiO2 was taken as an example to conduct the simulation, which would be ready to be extended to other systems. After melting the solid FeO·SiO2, we calculated the structural features, chemical and dynamical properties of the liquid FeO·SiO2 under 2000 K. The liquid FeO·SiO2 is primarily constituted by Si–O and Fe–O bonds, with the former being strong covalent bonds, while the latter showing the feature of ionic bonding. Charge analysis shows that Fe and O have a wide range of charge states, while the Bader charge of Si is relatively concentrated. At the same time, there are Fe-Fe clusters in the structure. The sulfur atom that is incorporated into the liquid FeO·SiO2 tends to form a stable bonding structure with three iron atoms, and the Si–S bond seems to be unstable thus unable to exist in the S-doped FeO·SiO2 silicate.
