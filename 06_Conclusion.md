@@ -122,3 +122,26 @@ We propose a new mechanism for sodium diffusion in alkali-silicate melt with low
 
 The dynamical structure is found to be strongly heterogeneous. During 150 ps we observe two distinct regions occupied by Sisingle bondO subnet and Osingle bondO cluster, the O atoms of which do not make any NBO ↔ BO. Here Si and BO are placed in the first region, while NBO and FO reside in the second region. The sodium number density in the second region is by 10 times larger than the first one. In fact, during 150 ps the second region resembles a preferential diffusion pathway for sodium and possesses a volume of 20.5% of simulation box.
 
+
+### 11. Molecular Dynamics Simulation of the Structure and Properties of CaO-SiO2-CaF2 Slag Systems
+
+- https://doi.org/10.1007/s11663-019-01547-7
+
+Conclusions
+In this study, we investigated the microstructure of CaO-SiO2-CaF2 (CSF) molten slag at different basicities and with different CaF2 contents using MD simulations and FT-IR measurements. The conclusions are as follows:
+
+(1)
+MD simulations show that in the CSF system, the average bond length of Si-O, Ca-O, and O-O are 1.61, 2.31, and 2.61 Å, respectively, whereas the coordinate number of Si does not change. The average angle of O-Si-O is unaffected by the basicity and remains at 109.2.
+
+(2)
+An increase in the basicity increases the values of Q0, Q1, and Q2 and decreases the values of the Q3 and Q4 species. Based on these calculations, the addition of CaF2 in the system has no significant effect on the depolymerization of the silicate network at a low or high basicity.
+
+(3)
+The FT-IR measurements demonstrated that the CaF2 has no obvious effect on the depolymerization of the network structure, and it acts mainly as a diluent. With increasing basicity, the corresponding peaks of the silicon tetrahedron structure shift to lower wave number regions, indicating a change in the melt structure from complex to simpler.
+
+(4)
+The viscosity values calculated via the MD simulation and FactSage software were essentially the same. A good linear relationship was observed between the viscosity of the molten slag and the microstructure parameters from NBO/T. Therefore, with increasing basicity or increasing CaF2 contents, the viscosity of the molten slag decreased. CaF2 may reduce the viscosity value but mainly acts as a diluent.
+
+
+
+
