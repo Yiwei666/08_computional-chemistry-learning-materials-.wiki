@@ -41,3 +41,10 @@ From a geochemical point of view, there is now a body of evidence that incipient
 [23] Calculations indicate 2.7 wt% silicon and 0.5 wt% oxygen could be added to the core through the magma ocean process if liquid iron is in equilibrium with silicate melt at the base of a deep magma ocean (39 GPa and 3116 K) and at the current bulk Earth composition. The oxygen content is lower than the current estimate of the core, implying a deeper magma ocean may need to be invoked.
 
 
+### 4. Carbon and other light element contents in the Earth’s core based on first-principles molecular dynamics
+
+- https://doi.org/10.1073/pnas.1203826109
+
+**Conclusions**
+
+The partition coefficient of C between liquid iron and silicate melt is determined to be 9 ± 3 based on FPMD. Assuming that C is distributed between the Earth’s core and mantle through magma ocean processes, the core is inferred to contain between 0.1–0.7 wt% C. Carbon thus plays a moderate role in the core density deficit and in the chalcophile and siderophile element distribution during core–mantle segregation processes. We further demonstrate that two-phase FPMD is a viable method by showing that it can provide partition coefficients that are in close agreement with experimental data and geochemical observations. Light element contents of the Earth’s core inferred by applying the partition coefficients agree with those derived from using the cosmochemical volatility curve of elements and geochemical mass balance arguments. Nitrogen deviates the most from this general agreement, suggesting a potential missing N problem for the Earth’s mantle.
