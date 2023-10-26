@@ -64,7 +64,17 @@ The newly derived equilibrium constants are used to calculate the composition of
 Variation of the Earth's magnetic field intensity may now be understood by the switch of mechanisms for driving the geodynamo, with the fast cooling from very high temperature at first, followed by the light-element precipitation, in particular magnesium exsolution, and then the inner core nucleation to power the geodynamo in sequence. The Earth's accretion processes, the Moon-forming Giant Impact, the resulting magma ocean all play important and indispensable roles in concert in the early history of the Earth and in its subsequent evolution.
 
 
+### 6. Molecular dynamics simulations of Y in silicate melts and implications for trace element partitioning
 
+- https://doi.org/10.1016/j.chemgeo.2012.08.021
+
+**4. Conclusions**
+
+We combined MD simulations and EXAFS spectroscopy to investigate the structural environment of Y as a trace element in silicate melts of varying composition. For the MD, a new interaction potential including polarization was constructed for the system Y―Ca―Al―Si―O, which proved to be accurate, transferable and computationally efficient. The simulations revealed two structural trends: First, the average coordination number of Y decreases when the melt polymerization decreases (i.e. when the Ca content increases). This change is accompanied by a decrease of the average Y―O distance by about 4%, and at the same time, oxygen disorder around Y is reduced. A very similar variation is also seen in EXAFS experiments on glasses, which corroborates the reliability of the simulation results.
+
+Second, the MD simulations for the three Ca-bearing melts indicate that the second (cationic) coordination shell around Y exhibits a larger Ca/(Si + Al) ratio than the bulk composition. In other words, Y tends to form clusters with the network modifier Ca, which implies that for a given melt, it is energetically more favorable for Y to share oxygen with Ca than with the network formers Si and Al. This, in turn, suggests that, given two melts of different composition, Y should partition preferentially into the one with larger Ca/(Si + Al) ratio, i.e. into the less polymerized melt. Indeed, modeling the exchange reaction of Y and Al between a Ca-free and a Ca-bearing melt by means of thermodynamic integration, we confirmed that minimization of Gibbs free energy drives Y into the Ca-bearing melt.
+
+In summary, using simple systems, we presented computational and experimental evidence on how the influence of melt composition on trace element partitioning can be rationalized in terms of atomic-scale processes. We found a systematic influence of melt composition on the microscopic melt structure around Y and investigated the energetic implications of structural changes. The exemplary result that Y incorporation into melts is facilitated by the presence of network modifiers is consistent with the general observation that REE prefer depolymerized melts to polymerized ones. Although most systems which are studied experimentally, and Nature itself, are more complex than the melts investigated in this study, we still hold that the underlying mechanisms are the same in both cases.
 
 
 
