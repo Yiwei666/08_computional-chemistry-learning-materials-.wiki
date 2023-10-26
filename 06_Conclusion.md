@@ -30,5 +30,14 @@ Concerning the structure of the melt network around CO2 species, the carbonate i
 From a geochemical point of view, there is now a body of evidence that incipient melting may occur at depth up to 300 km under oceanic ridges ([Dasgupta and Hirschmann, 2006](https://www.sciencedirect.com/science/article/pii/S0016703711000068#b0200)) or in plumes (for a review see [Bell and Simonetti (2010)](https://www.sciencedirect.com/science/article/pii/S0016703711000068#b0050)) and carbonate liquids may be at the origin of these melts. In this context it is not immaterial that the present simulation study predicts a very high solubility of CO2 in basaltic and kimberlitic melts at high pressure (as high as 20–25 wt% CO2 at 80 kbar). Although the evaluation of CO2 solubility done here is more like a maximum of what may happen in the source regions, our finding suggests that a great amount of CO2 could be scavenged by interstitial melts (at very low melt fraction) in the upper mantle. So we hope that the present simulation results will promote the development of new degassing scenarios whose the initial step should start in the deep mantle.
 
 
+### 3. Partitioning of Si and O between liquid iron and silicate melt: A two-phase ab-initio molecular dynamics study
+
+- https://doi.org/10.1029/2009GL039751
+
+**4. Conclusions**
+
+[22] A two-phase ab-initio molecular dynamics simulation method is established to investigate the partitioning of Si and O between liquid iron and silicate melt in the system O-Mg-Fe-Si. The results from the ab-initio calculations are found to be in close agreement with experimental data.
+
+[23] Calculations indicate 2.7 wt% silicon and 0.5 wt% oxygen could be added to the core through the magma ocean process if liquid iron is in equilibrium with silicate melt at the base of a deep magma ocean (39 GPa and 3116 K) and at the current bulk Earth composition. The oxygen content is lower than the current estimate of the core, implying a deeper magma ocean may need to be invoked.
 
 
