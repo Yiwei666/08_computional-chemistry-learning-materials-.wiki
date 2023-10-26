@@ -216,17 +216,14 @@ We have investigated (K,Li)Cl and (K,Na)Cl mixtures with five different composit
 4. Conclusions
 
 In this work, we explored the application of AIMD calculations on predicting slags’ structure, charge distribution and the sulfur dissolution mechanism. A comparative study of liquid CaO-SiO2 and MnO-SiO2. was conducted, which would be ready to be extended to other systems. After melting the solid CaO-SiO2 and MnO-SiO2., the structural features and charge distribution of the two systems are calculated under 2000 K. Subsequently, further calculations were made for the sulfur-doped system. The main conclusions are as follows:
-1.
-Both liquid CaO-SiO2 and MnO-SiO2 are composed of Si-O and Ca-O/Mn-O units. Among them, Si-O has a strong polar bond while Ca-O and Mn-O show ionicity, and Mn-O has weaker ionicity than Ca-O. A small amount of Mn-Mn clusters are found in liquid MnO-SiO2.
 
-2.
-Charge analysis depicts that there is less charge around Ca, while there are relatively more charges around Mn. Bader charge analysis shows that the valence of oxygen in the MnO-SiO2 slag is widely distributed within the range from − 1.7 e~− 0.8 e, and that of oxygen in CaO-SiO2 is − 1.7 e~− 1.4 e. The Bader charge of Ca and Mn atoms are distributed between 1.5 and 1.7e and 0.6–1.6e, while Si is mainly concentrated around 3e.
+1.Both liquid CaO-SiO2 and MnO-SiO2 are composed of Si-O and Ca-O/Mn-O units. Among them, Si-O has a strong polar bond while Ca-O and Mn-O show ionicity, and Mn-O has weaker ionicity than Ca-O. A small amount of Mn-Mn clusters are found in liquid MnO-SiO2.
 
-3.
-Sulfur doping calculations show that S forms a stable bonding structure with Mn atoms when incorporated into the liquid MnO-SiO2, and the Si–S bond is hardly found in the S-doped MnO-SiO2 silicate. However, in the CaO-SiO2 system, the S atom does not undergo rapid bond transitions, tends to form Si-S-Ca bonding structures.
+2.Charge analysis depicts that there is less charge around Ca, while there are relatively more charges around Mn. Bader charge analysis shows that the valence of oxygen in the MnO-SiO2 slag is widely distributed within the range from − 1.7 e− 0.8 e, and that of oxygen in CaO-SiO2 is − 1.7 e− 1.4 e. The Bader charge of Ca and Mn atoms are distributed between 1.5 and 1.7e and 0.6–1.6e, while Si is mainly concentrated around 3e.
 
-4.
-The uneven distribution of charge in MnO-SiO2 system can affect the transformation of oxygen types, resulting in the decrease of bridged oxygen and the increase of non-bridged oxygen during desulphurization. However, there is no charge effect in CaO-SiO2 system, and the non-bridged oxygen will be consumed in the desulfurization process, resulting in the decrease of non-bridged oxygen and the increase of bridged oxygen.
+3.Sulfur doping calculations show that S forms a stable bonding structure with Mn atoms when incorporated into the liquid MnO-SiO2, and the Si–S bond is hardly found in the S-doped MnO-SiO2 silicate. However, in the CaO-SiO2 system, the S atom does not undergo rapid bond transitions, tends to form Si-S-Ca bonding structures.
+
+4.The uneven distribution of charge in MnO-SiO2 system can affect the transformation of oxygen types, resulting in the decrease of bridged oxygen and the increase of non-bridged oxygen during desulphurization. However, there is no charge effect in CaO-SiO2 system, and the non-bridged oxygen will be consumed in the desulfurization process, resulting in the decrease of non-bridged oxygen and the increase of bridged oxygen.
 
 
 ### 18. An Ab Initio Molecular Dynamics Simulation of Liquid FeO–SiO2 Silicate System with Sulfur Dissolving
