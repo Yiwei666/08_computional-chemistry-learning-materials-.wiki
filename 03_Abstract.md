@@ -27,20 +27,24 @@ To guide the research and development of CaO-Al2O3-based mold fluxes, the influe
 The structure evolution of CaO-Al2O3-B2O3 slag at 1873 K with various CaO/Al2O3 ratio in 0.7 to 1.5 was studied by first-principles molecular dynamics. The bond stability was in the order of B-O > Al-O > Ca-O > O-O. In addition, the average coordination number of B and Al was observed as the increase in the CaO/Al2O3 ratio from 0.7 to 1.1, while decrease with further CaO/Al2O3 addition to 1.5. Combining the results of oxygen distribution and FTIR spectra, the slag polymerization degree was decreased with CaO/Al2O3 enhancement. Ca-O was ionic bond, while B-O and Al-O were charge-transfer bond, so that the structure evolutions of B-O and Al-O network were accompanied with charge transfer. Each O bonded with B formed a stable electron cloud connection, which was beneficial to the stability of B-O network structure, and there were few stable electron cloud connections between each O bonded to Al.
 
 
-### 5.
+### 5. Stabilization mechanism of arsenic-sulfide slag by density functional theory calculation of arsenic-sulfide clusters
 
--
+- https://doi.org/10.1016/j.jhazmat.2020.124567
+
+Stabilization of arsenic sulfur slag (As‒S slag) is of high importance to prevent the release of deadly As pollutants into environment. However, the molecular understanding on the stability of As‒S slag is missing, which in turn restricts the development of robust approach to solve the challenge. In this work, we investigated the structure-stability relationship of As‒S slag with adopting various As‒S clusters as prototypes by [density functional theory](https://www.sciencedirect.com/topics/earth-and-planetary-sciences/density-functional-theory) (DFT). Results showed that the configuration of S multimers-covering-(As2S3)n is the most stable structure amongst the candidates by the analysis of energies and bonding characteristics. The high stability is explained by orbital composition that the 4p-orbital (As) binding with 3p-orbital (S) decreases energy level of highest occupied molecular orbital (HOMO). Inspired from the calculations, an excess-S-based hydrothermal method was successfully proposed and achieved to promote the stabilization of As‒S slag. Typically, the As concentration from the leaching test of stabilized As‒S slag is only 0.8 mg/L, which is much lower than the value from other stabilized slag.
+
+### 6. Ab initio molecular dynamics assessment of thermodynamic and transport properties in (K,Li)Cl and (K, Na)Cl molten salt mixtures
+
+- https://doi.org/10.1016/j.molliq.2020.115262 
+
+[Molten salt](https://www.sciencedirect.com/topics/physics-and-astronomy/molten-salts) mixtures are integral part of highly important technological applications such as nuclear reactors. However, due to inherent difficulties associated with experiment at high temperatures and the intrinsic complexity of liquid-phase multi-component systems, understanding their properties at a molecular level remains a challenge. Here, we report on an ab initio [molecular dynamics](https://www.sciencedirect.com/topics/chemistry/molecular-dynamics) investigation on structural, electronic, transport, and [thermal properties](https://www.sciencedirect.com/topics/physics-and-astronomy/thermodynamic-properties) of two common molten salt mixtures, (K, Li)Cl and (K,Na)Cl, at five different [compositions](https://www.sciencedirect.com/topics/chemistry/phase-composition) and three temperatures. Most of the properties were found to depend on both composition and temperature. While properties, like atomic charges, show additive behaviors, other properties, such as electrical conductivity, show considerable deviations from additivity. We shall show that the mixing of the molten salt mixtures is mainly driven by entropy, and that the KCl and LiCl mix better than KCl and NaCl. Our computational results are in general consistent with available experimental data. Comparison with available theoretical data is also provided.
 
 
-### 6.
+### 7. Effects of La2O3 Addition into CaO-SiO2 Slag: Structural Evolution and Impurity Separation from Si-Sn Alloy
 
--
+- https://doi.org/10.1007/s11663-021-02232-4
 
-
-
-### 7.
-
--
+Boron (B) and phosphorus (P) are the most problematic impurities to be removed in the production of solar-grade silicon by the metallurgical process. In this work, the distribution of B and P between CaO-(La2O3)-SiO2 slags and Si-10 mass pct Sn melt was experimentally studied. B distribution coefficient increased from 2.93 in binary CaO-SiO2 slag to 3.33 and 3.65 with 2 and 10 mass pct La2O3 additions, respectively. In the followed acid-leaching experiments, the slag-treated Si-Sn alloys exhibited higher B and P removal than that of the initial alloy without slag treatment. Molecular dynamics simulations were performed to study the effect of La2O3 addition on the slag structural and transport properties. A novel oxygen classification method was proposed to distinguish the different structural roles of La and Ca in the CaO-La2O3-SiO2 system. It was found that La3+ prefers to stay in the depolymerized region, mostly connects with 6-7 non-bridging oxygen, and requires a weak charge compensation with Ca2+. Possible silicothermic reduction was evaluated to discuss the slag chemistry and the mass transfer between slag and metal phase. A thermodynamic model was derived to theoretically study the alloying effect on impurity distribution in slag refining where positive interaction coefficient and high alloying concentration were found most beneficial to improve the impurity removal.
 
 
 
