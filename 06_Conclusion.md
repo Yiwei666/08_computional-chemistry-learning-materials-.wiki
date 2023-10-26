@@ -127,7 +127,8 @@ The dynamical structure is found to be strongly heterogeneous. During 150 ps w
 
 - https://doi.org/10.1007/s11663-019-01547-7
 
-Conclusions
+**Conclusions**
+
 In this study, we investigated the microstructure of CaO-SiO2-CaF2 (CSF) molten slag at different basicities and with different CaF2 contents using MD simulations and FT-IR measurements. The conclusions are as follows:
 
 (1)
@@ -143,5 +144,69 @@ The FT-IR measurements demonstrated that the CaF2 has no obvious effect on the d
 The viscosity values calculated via the MD simulation and FactSage software were essentially the same. A good linear relationship was observed between the viscosity of the molten slag and the microstructure parameters from NBO/T. Therefore, with increasing basicity or increasing CaF2 contents, the viscosity of the molten slag decreased. CaF2 may reduce the viscosity value but mainly acts as a diluent.
 
 
+### 12. Stabilization mechanism of arsenic-sulfide slag by density functional theory calculation of arsenic-sulfide clusters
+
+- https://doi.org/10.1016/j.jhazmat.2020.124567
+
+**4. Conclusion**
+
+In summary, DFT calculations were applied to investigate the structural stability of various As‒S clusters. The analysis of structural character suggest the S multimers-covering-As2S3 configuration possessed the highest stability amongst the candidates. The binding energy and [formation energy of](https://www.sciencedirect.com/topics/earth-and-planetary-sciences/energy-of-formation) S multimers-covering-As2S3 is 3.74 and 26.0 eV, respectively. In typical, the electronic information confirms the stabilized mechanism is contributed to the 4p-orbital (As) binding with 3p-orbital (S) decreases energy level of HOMO. Motivated by the calculation results, a rational design was proposed by adding additional S into the As2S3 powders in the hydrothermal reaction to produce a chemically stable compound. Based on the standard toxicity leaching experiments, the As concentration in the leachate is only 0.8 mg/L, which is far lower than the As‒S compounds without interaction with S. The theoretical understanding on the structure-stability relationship of As‒S clusters and the inspired treatment method open a hopeful window for large-scale stabilization treatment of As‒S slag.
 
 
+### 13. Ab Initio Modeling of Structure and Properties of Single and Mixed Alkali Silicate Glasses
+
+- https://doi.org/10.1021/acs.jpca.7b06530
+
+In this paper, we presented the results of simulation on three single and two mixed alkali silicate glasses containing 20 and 30 mol % of alkali oxide using an accurate AIMD technique. The resulting structures in the form of BL and BA distributions are analyzed in detail showing the difference in the case of Li doping. The main focus is on the electronic structure, interatomic bonding, and their compositional dependence using the ab initio OLCAO method. The results are generally in good agreement with experiments. The doping of alkali oxide in silica network lead to the depolymerization of the network structure with different effects for different alkali oxides. This effect is more prominent with increasing size of the ion and with increasing alkali oxide content. The electronic structure calculation shows that the TBOD decreases with increased alkali content or a reduction in the internal cohesion in alkali silicate glass. The Li-doped silicate shows more difference in the calculated mechanical and optical properties than Na and K doped glass. The main conclusion is that MAE is only observed in the elastic properties showing deviation of mechanical parameters from the simple additive rule from single ion glasses. However, the present study did not address the possibility of phases separations in discussing the MAE, in which the two different alkali atoms in the silicate may tend to cluster in regions dominated by type. Such scenarios cannot be ruled out and can be investigated using the same methodology adapted in the paper. It will require separated modeling with a segregated region with the same number of alkali ions very similar to the work we published in ref [49](javascript:void(0);) for mixed a-Si1–xGexO2 (x = 0 to 1) glass with a much larger model. That being said, we believe that the segregated model is unlikely because the simulation we did is with AIMD with quenching from high temperature down to low temperature. Any segregation that may exist will be fully accounted for.
+The implications of the present work can exemplify that AIMD in conjunction with the rigorous quantum mechanical evaluation of the physical properties will be the preferred venue for studying complex multicomponent glasses over the classical approach. These include the properties related to ionic motion in order to explore the ways and means to increase the durability of the glass and the origin of MAE in alkali silicate glass. The subject of doping and codoping with multiple cations in bulk silica glass and on surfaces with the presence of water molecules are viable possibilities using the methodologies demonstrated in this paper, assuming sufficient computational resources are available in using larger models. Such work, in conjunction with parallel experimental investigation can accelerate the speed of development for better products in commercial markets. Some of these projects are currently in progress and will be reported in the near future.
+
+
+### 14. Effect of alkaline oxides on aluminate slag structure by first principles calculation
+
+- https://doi.org/10.1016/j.molliq.2023.123088
+
+**4. Conclusions**
+Through the first-principles molecular dynamics simulation, the influence mechanism of 8 mol% alkaline oxides (Na2O, Li2O, BaO, MgO) on the molecular-atom-electron multi-scale structure characteristics of aluminate slag (CaO/Al2O3 = 1.3) at 1873 K was analyzed. The following conclusions were obtained.
+
+(1)
+The stability between each atom and oxygen was in the order of Al-O > Mg-O > Ca-O > Li-O > Ba-O > Na-O. With the addition of alkaline oxides, the stability of Al-O and Ca-O bonds in each slag system was NAC ≈ BAC > LAC ≈ AC > MAC, indicating that BaO and Na2O increase the stability of Al-O and Ca-O bonds, while MgO was contrary action. Furthermore, due to the amphoteric characteristics of Al2O3, the proportion of AlV and the CN of Al were AC > MAC > LAC > BAC > NAC, describing that the addition of alkaline oxides in CaO-Al2O3 slag was beneficial to promote the stability of [AlO4]5- tetrahedron, and the strength was Na2O > BaO > Li2O > MgO.
+
+(2)
+With adding 8 mol% alkaline oxide in CaO-Al2O3 slag, the alkaline cations partially replace the original Ca2+ combined with Onb to promote the structure [depolymerization](https://www.sciencedirect.com/topics/chemistry/depolymerization), and the ability was ranked as NAC > BAC > MAC > LAC, which were consistent with the results of O1s XPS and FTIR spectra. Moreover, alkaline cations also combined with Ob and Ot to play a charge compensation role with the ability sequenced as Na+ > Li+ > Ba2+ > Mg2+ because of the different [polarizability](https://www.sciencedirect.com/topics/chemistry/polarizability). In view of the excellent characteristics of in Al-O structure stabilization, charge compensation and structure depolymerization, adding appropriate amount of Na2O/BaO was necessary to effectively regulate the performances of low/non-reactive mold flux.
+
+(3)
+It can be concluded from PDOS and ELF that [ionic bonds](https://www.sciencedirect.com/topics/chemistry/ionic-bonding) were formed between alkaline cations and O. In the Al-O tetrahedral structure, the localized electrons around O formed small synapses pointing to Al, forming a charge transfer bond, and a small number of electrons were localized between O and O, forming a chemical bond, which surrounds Al to form a closed structure. Therefore, alkaline oxides played two roles of depolymerization and charge compensation. It is through the interaction of alkaline cations with the closed structure of Al-O tetrahedron to maintain the balance of force and charge, which together constituted a relatively stable slag system.
+
+
+### 15. First-principles study on microstructure of CaO-Al2O3-B2O3 slag
+
+- https://doi.org/10.1016/j.molliq.2022.120738
+
+**4. Conclusions**
+The electronic structure and evolution law of CaO-Al2O3-B2O3 system slag with various C/A ratios were calculated by first-principles molecular dynamics. The following conclusions were obtained:
+(1)
+With the increase of C/A, the bond length of B-O bond remained unchanged, while the bond length of Al-O bond decreased. The stability of the corresponding bonds of each atom was in the order of B-O > Al-O > Ca-O > O-O. The CNs of B-O and Al-O increased first and then decreased.
+
+(2)
+The proportion of Of and Onb augmented, while the proportion of Ob and Ot decreased monotonously with the increase of C/A. In addition, XPS and FTIR results were consistent with the simulation results of that Al-O and B-O network depolymerized.
+
+(3)
+From the ELF, Ca and O existed in the form of [ionic bond](https://www.sciencedirect.com/topics/chemistry/ionic-bonding), and B and Al connected with O formed charge-transfer bond. From the Bader charge, the [oxygen ion](https://www.sciencedirect.com/topics/chemistry/oxygen-ion) charge from low to high was Onb < Ob < Ot.
+
+(4)
+The structural evolution from BIII to BIV was accompanied by the charge transfer from the new bonded O to BIII, and the near-plane B-O triangular structure became tetrahedral. A stable electronic cloud connection was formed between each O of the B bond, which was beneficial to the stability of the B-O network structure.
+
+(5)
+The structural evolution process between AlIV, AlV and AlVI was also accompanied by charge transfer. When AlIV transformed to AlV, the newly bonded O atoms gained charge and Al was pulled from the middle of the four O atoms to the edge of the tetrahedron, while when AlV changed to AlVI, the newly bonded O atoms lost charge and formed an [octahedron](https://www.sciencedirect.com/topics/chemistry/octahedral-crystal) structure. There were few stable electron cloud connections between O bonded with Al, which may be the essential reason for Al2O3 to be amphoteric oxide.
+
+
+### 16. Ab initio molecular dynamics assessment of thermodynamic and transport properties in (K,Li)Cl and (K, Na)Cl molten salt mixtures
+
+- https://doi.org/10.1016/j.molliq.2020.115262
+
+**4. Concluding remarks**
+
+We have investigated (K,Li)Cl and (K,Na)Cl mixtures with five different compositions and at three different temperatures and compared our computational results with experimental data where available. In most cases, our computational results, from ab initio molecular dynamics, are consistently in better agreement with experimental measurements than those classical molecular dynamics. Most of the physicochemical properties of the mixtures depend on composition and temperature. Properties, such as the atomic charges, show some degree of additive behavior, while others, including ionic conductivity, show negative deviations from additivity. The primary reasons for this difference can be traced to the ability of ab initio molecular dynamics to account for both [polarizability](https://www.sciencedirect.com/topics/chemistry/polarizability) of ions as well as the charge fluctuations that accompany change in coordination environments. In studying the mixing properties of the salts, we found that it is mainly driven by entropy and that, KCl and LiCl mix better than KCl and NaCl. This study provides the first systematic ab initio insights into molten salt mixture systems. It also confirms the power of the theoretical approaches adopted to provide insights and enrich missing data for the predictions of [thermal properties](https://www.sciencedirect.com/topics/physics-and-astronomy/thermodynamic-properties) that are difficult to measure.
+
+
+### 17. 
