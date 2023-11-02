@@ -15,7 +15,7 @@ Welcome to the 08_computional-chemistry-learning-materials- wiki!
 
 - [分子动力学模拟降温步骤](https://yiwei666.github.io/2022/07/27/DFT-based-%E9%99%8D%E6%B8%A9%E7%A8%8B%E5%BA%8F/)
 
-- []()
+
 
 **2. 计算方法**
 
