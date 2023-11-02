@@ -1,7 +1,76 @@
-### 1. An Ab Initio Molecular Dynamics Simulation of Liquid FeO–SiO2 Silicate System with Sulfur Dissolving
+### 1. 
 
-- https://doi.org/10.1007/s11663-021-02263-x
+- 
 
-Due to the limitations of high-temperature experiments, it is difficult to explain the mechanism of macroscopic property changes from the perspective of microstructure. With the development of computational capacity, the simulation of the silicate structure has been carried out in the past decades.[19–22] Classical molecular dynamics (MD) has been used to provide useful information on simple binary silicate systems,[23–28] it can provide the structural unit changes of silicate systems with different compositions and different temperatures, but it cannot conduct further research on the electric charge. Ab Initio molecular dynamics (AIMD) based on first principles can calculate the electronic structure and energy of the simulated system at a certain time step and the force of each nucleus. This method overcomes the limitations of classical molecular dynamics simulation and can combine first principles or semi-empirical electronic structure calculation methods with molecular dynamics simulation to realize the essential understanding of the melting structure information of silicate under high-temperature conditions. This method is often used to study catalysis,[29,30] proton transfer,[31] etc. Meantime, the ab initio molecular dynamics simulations have been successfully applied in the melting process of liquid metal[32–35] and the silicate oxide system.[20,36–40] In the silicate oxide system, Johannes[41] studied the structure and electronic properties of liquid and amorphous SiO2. De Koler[37] and Georg Spiekermann[42] study the thermodynamic properties and structural vibration properties of the binary system MgO–SiO2 by AIMD. For the FeO–SiO2 system, Huang[43] investigated Fe–Si–O ternaries from 3800 K to 4800 K at CMB pressure (136 GPa). However, there is little research on charge information, element valence information, and desulfurization mechanism for FeO–SiO2, and further research is still needed.
 
-In the current work, systematic investigations of FeO–SiO2 silicate were performed to obtain its structural feature and reveal the influence of sulfur corporation on the internal bonding and diffusion features using AIMD simulations.
+
+
+
+
+### 2. 
+
+- 
+
+
+
+
+
+
+### 3. 
+
+- 
+
+
+
+
+
+
+### 4. 
+
+- 
+
+
+
+
+
+
+
+### 5. 
+
+- 
+
+
+
+
+
+
+
+
+### 6. 
+
+- 
+
+
+
+
+
+
+
+### 7. 
+
+- 
+
+
+
+
+
+
+### 8. 
+
+- 
+
+
+
+
+
+
