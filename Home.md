@@ -21,6 +21,8 @@ Welcome to the 08_computional-chemistry-learning-materials- wiki!
 
 - [经典分子动力学模拟势参数](https://yiwei666.github.io/2021/05/25/MD-potential-parameters/)
 
+- [经典分子动力学模拟文献总结](https://yiwei666.github.io/2021/06/02/Summary-of-Potential/)
+
 - [Gaussian量子化学计算](https://yiwei666.github.io/2021/06/09/Gaussian-Summary/)
 
 - [从头算分子动力学模拟文献总结](https://yiwei666.github.io/2021/06/08/AIMD-Summary/)
