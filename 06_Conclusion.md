@@ -184,6 +184,7 @@ It can be concluded from PDOS and ELF that [ionic bonds](https://www.sciencedire
 
 **4. Conclusions**
 The electronic structure and evolution law of CaO-Al2O3-B2O3 system slag with various C/A ratios were calculated by first-principles molecular dynamics. The following conclusions were obtained:
+
 (1)
 With the increase of C/A, the bond length of B-O bond remained unchanged, while the bond length of Al-O bond decreased. The stability of the corresponding bonds of each atom was in the order of B-O > Al-O > Ca-O > O-O. The CNs of B-O and Al-O increased first and then decreased.
 
