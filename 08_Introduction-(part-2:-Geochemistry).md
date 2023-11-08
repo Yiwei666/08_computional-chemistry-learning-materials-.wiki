@@ -127,10 +127,23 @@ In this study, we performed FPMD simulations of Zr4+, Hf4+, Nb5+ and Ta5+ in anh
 
 
 
-### 8. 
+### 8. Ab Initio Prediction of Potassium Partitioning Into Earth's Core
+
+- https://doi.org/10.1029/2018JB015522
+
+**1 Introduction**
+
+The generation of Earth's magnetic field, convection in the mantle and outer core, and the age of the inner core are intimately governed by energy transferred from the Earth core. The energy sources are mainly attributed to the gravitational energy accumulated when the proto-Earth was accreted, the latent heat released at the inner core crystallization, and the gravitational energy released from the light element exclusion that is associated with the inner core solidification (Buffett et al., [1996](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0010); Gibbins et al., [2004](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0021)). Another possible contribution could be from a radioactive decay of long-lived radionuclides, including potassium, uranium, and thorium that are potentially present in the core (Labrosse et al., [2001](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0032); Nimmo et al., [2004](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0038)).
+
+Potassium, uranium, and thorium are lithophile elements and expected to be distributed in the silicate Earth. The concentrations of uranium and thorium in the bulk silicate Earth (BSE) are comparable with CI-chondrites, allowing only limited amounts to be incorporated into Earth's core (McDonough & Sun, [1995](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0036)). In contrast to uranium and thorium, potassium is possibly favorable for being present in the core due to its chemical features. The concentration of potassium in the BSE is ~240 ppm, which is strongly depleted compared with CI-chondrites (McDonough & Sun, [1995](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0036)). The substantial evaporation loss of potassium during the early stage of the Earth evolution was, however, denied by the evidence showing similar potassium isotopic ratios in samples from Earth, Moon, and chondrites (Humayun & Clayton, [1995](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0024)). The existence of an incompatible-element-enriched layer hidden in deep mantle is also ruled out by geodynamics studies (Campbell, [2001](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0012); Helffrich & Wood, [2001](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0022)). Another possibility is the incorporation of potassium into the core, which can compensate its depletion in the BSE compared to CI-chondrite.
+
+The amount of potassium that can be incorporated into the core is determined by its partitioning between silicate and metallic systems. A number of laboratory experiments have therefore been performed to measure the metal/silicate partitioning coefficient of potassium (e. g., Blanchard et al., [2017](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0007); Bouhifd et al., [2007](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0008); Chabot & Drake, [1999](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0014); Corgne et al., [2007](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0015); Gessmann & Wood, [2002](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0019); Murthy et al., [2003](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0037); Watanabe et al., [2014](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB015522#jgrb52971-bib-0046)). However, the results scatter significantly (by four orders of magnitude) potentially due to wide variations of the potassium partitioning depending on temperature, pressure, composition, and/or oxygen fugacity. In this study, free energy calculations have been conducted to clarify the metal/silicate partitioning behavior of potassium using the ab initio molecular dynamics simulations combined with thermodynamics integration technique. Potential controlling factors including temperature, pressure, and metallic composition with different types of light elements are investigated. Electronic and atomic structures are then analyzed to elucidate the mechanisms of potassium partitioning.
+
+
+
+### 9. 
 
 - 
-
 
 
 
