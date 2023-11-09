@@ -12,6 +12,12 @@ We segregated coexisting gabbroic and granitic melts by centrifuging them at hig
 MANY geochemical processes, such as crystallization of silicate magmas or planetary differentiation, require a knowledge of the way in which elements become partitioned between coexisting crystal and liquid phases1,2. But quantitative prediction of crystal/melt partition coefficients from thermodynamic principles has not previously been possible. By studying the partitioning of 15 elements between silicate minerals and their coexisting melts, we show here that the partitioning behaviour of any series of isovalent cations can be rationalized in terms of a simple model in which the size and elasticity of the crystal lattice sites play a critical role. We find that elasticity varies linearly with the formal charge of the cation. This model allows us to predict element partitioning behav-iour solely from the physical characteristics of the cation sites in the crystal.
 
 
+### 3. Site-ordering effects on element partitioning during rapid solidification of alloys
+
+- https://doi.org/10.1038/383150a0
+
+WHEN an alloy solidifies, the component elements are often redistributed between the solid and liquid phases, so that the composition of the growing solid differs from that of the liquid. This effect, known as solute partitioning1, is the main cause of inhomogeneity in alloys, affecting both the nature and the mechanical properties (for example, brittleness) of the solidified material. If solidification is rapid, the solid-liquid interface is no longer in equilibrium, and it is generally accepted—and has been demonstrated2 for solid solutions—that this gives rise to reduced partitioning, in the limit leading to a solid having the same composition as the liquid through a process known as 'solute trapping'3. We have recently argued4 on theoretical grounds that, when the solidifying phase shows site ordering, the partitioning behaviour can be considerably more complex: rapid solidification might lead to increased partitioning, a change in the direction of partitioning, or an absence of partitioning at solidification rates much lower than expected. Here we report the experimental verification of this phenomenon by demonstrating inverted partitioning during rapid solidification of the intermetallic compound NiAl.
+
 
 
 
