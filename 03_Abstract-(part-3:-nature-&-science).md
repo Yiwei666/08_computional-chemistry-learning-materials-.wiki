@@ -41,7 +41,11 @@ The giant Carlin-type Au deposits (Nevada, USA) contain gold hosted in arsenic-r
 卡林型金矿床（美国内华达州）含有富含砷的铁硫化物（黄铁矿）中的金，但控制这些热液系统中金的封存过程尚不明确。在这里，我们提出了一项实验研究，研究了在类似卡林型金矿床条件下金和砷在热液流体和黄铁矿之间的分布。我们发现，金从流体中强烈地分配到新形成的黄铁矿中，取决于砷浓度，而这两种微量元素的耦合分配行为对金的沉淀至关重要。基于我们实验获得的分配系数，我们制定了一个质量平衡模型，显示在这些系统中，简单的分配（以及底层的吸附过程）是主要的沉积过程。我们的研究结果有助于解释为什么卡林型金矿床中的黄铁矿能够如此高效地从热液流体中清除金，形成巨大的矿床。
 
 
+### 6. Breaking of Henry’s law for sulfide liquid–basaltic melt partitioning of Pt and Pd
 
+- https://www.nature.com/articles/s41467-021-26311-x
+
+Platinum group elements are invaluable tracers for planetary accretion and differentiation and the formation of PGE sulfide deposits. Previous laboratory determinations of the sulfide liquid–basaltic melt partition coefficients of PGE () yielded values of 102–109, and values of >105 have been accepted by the geochemical and cosmochemical society. Here we perform measurements of at 1 GPa and 1,400 °C, and find that increase respectively from 3,500 to 3.5 × 105 and 1,800 to 7 × 105, as the Pt and Pd concentration in the sulfide liquid increases from 60 to 21,000 ppm and 26 to 7,000 ppm, respectively, implying non-Henrian behavior of the Pt and Pd partitioning. The use of values of 2,000–6,000 well explains the Pt and Pd systematics of Earth’s mantle peridotites and mid-ocean ridge basalts. Our findings suggest that the behavior of PGE needs to be reevaluated when using them to trace planetary magmatic processes.
 
 
 
