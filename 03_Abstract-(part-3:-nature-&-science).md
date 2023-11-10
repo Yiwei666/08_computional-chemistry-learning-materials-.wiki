@@ -32,9 +32,13 @@ WHEN an alloy solidifies, the component elements are often redistributed between
 Partition coefficients of monovalent trace ions between liquids and either solid NaNO3 or KCl were determined. The isotropic elastic model of ionic crystals was used for calculating the energy change caused by the ionic substitutions. The observed values of partition coefficients in KCl are in good agreement with calculated values.
 
 
+### 5. Coupled partitioning of Au and As into pyrite controls formation of giant Au deposits
 
+- https://www.science.org/doi/10.1126/sciadv.aav5891
 
+The giant Carlin-type Au deposits (Nevada, USA) contain gold hosted in arsenic-rich iron sulfide (pyrite), but the processes controlling the sequestration of Au in these hydrothermal systems are poorly understood. Here, we present an experimental study investigating the distribution of Au and As between hydrothermal fluid and pyrite under conditions similar to those found in Carlin-type Au deposits. We find that Au from the fluid strongly partitions into a newly formed pyrite depending on the As concentration and that the coupled partitioning behavior of these two trace elements is key for Au precipitation. On the basis of our experimentally derived partition coefficients, we developed a mass balance model that shows that simple partitioning (and the underlying process of adsorption) is the major depositional process in these systems. Our findings help to explain why pyrite in Carlin-type gold deposits can scavenge Au from hydrothermal fluids so efficiently to form giant deposits.
 
+卡林型金矿床（美国内华达州）含有富含砷的铁硫化物（黄铁矿）中的金，但控制这些热液系统中金的封存过程尚不明确。在这里，我们提出了一项实验研究，研究了在类似卡林型金矿床条件下金和砷在热液流体和黄铁矿之间的分布。我们发现，金从流体中强烈地分配到新形成的黄铁矿中，取决于砷浓度，而这两种微量元素的耦合分配行为对金的沉淀至关重要。基于我们实验获得的分配系数，我们制定了一个质量平衡模型，显示在这些系统中，简单的分配（以及底层的吸附过程）是主要的沉积过程。我们的研究结果有助于解释为什么卡林型金矿床中的黄铁矿能够如此高效地从热液流体中清除金，形成巨大的矿床。
 
 
 
