@@ -47,9 +47,13 @@ The giant Carlin-type Au deposits (Nevada, USA) contain gold hosted in arsenic-r
 
 Platinum group elements are invaluable tracers for planetary accretion and differentiation and the formation of PGE sulfide deposits. Previous laboratory determinations of the sulfide liquid–basaltic melt partition coefficients of PGE () yielded values of 102–109, and values of >105 have been accepted by the geochemical and cosmochemical society. Here we perform measurements of at 1 GPa and 1,400 °C, and find that increase respectively from 3,500 to 3.5 × 105 and 1,800 to 7 × 105, as the Pt and Pd concentration in the sulfide liquid increases from 60 to 21,000 ppm and 26 to 7,000 ppm, respectively, implying non-Henrian behavior of the Pt and Pd partitioning. The use of values of 2,000–6,000 well explains the Pt and Pd systematics of Earth’s mantle peridotites and mid-ocean ridge basalts. Our findings suggest that the behavior of PGE needs to be reevaluated when using them to trace planetary magmatic processes.
 
+### 7. Reconciling metal–silicate partitioning and late accretion in the Earth
 
+- https://doi.org/10.1038/s41467-021-23137-5
 
+Highly siderophile elements (HSE), including platinum, provide powerful geochemical tools for studying planet formation. Late accretion of chondritic components to Earth after core formation has been invoked as the main source of mantle HSE. However, core formation could also have contributed to the mantle’s HSE content. Here we present measurements of platinum metal-silicate partitioning coefficients, obtained from laser-heated diamond anvil cell experiments, which demonstrate that platinum partitioning into metal is lower at high pressures and temperatures. Consequently, the mantle was likely enriched in platinum immediately following core-mantle differentiation. Core formation models that incorporate these results and simultaneously account for collateral geochemical constraints, lead to excess platinum in the mantle. A subsequent process such as iron exsolution or sulfide segregation is therefore required to remove excess platinum and to explain the mantle’s modern HSE signature. A vestige of this platinum-enriched mantle can potentially account for 186Os-enriched ocean island basalt lavas.
 
+高铁亲和元素（HSE），包括铂，为研究行星形成提供了强大的地球化学工具。地球核心形成后的晚期陨石成分追加被认为是地幔HSE的主要来源。然而，核心形成也可能对地幔的HSE含量有所贡献。我们通过激光加热金刚石夹具实验获得的铂金属-硅酸盐分配系数测量结果表明，在高压和高温下，铂的分配到金属中较低。因此，地幔在核-幔分化后可能富集了铂。结合这些结果并同时考虑其他地球化学约束的核心形成模型导致地幔中存在过量的铂。因此，需要后续的过程，如铁析出或硫化物分离，来去除过量的铂并解释地幔现代HSE特征。这种富含铂的地幔的痕迹可能解释了富含186Os的洋岛玄武岩熔岩。
 
 
 
