@@ -70,14 +70,14 @@ MANY geochemical processes, such as crystallization of silicate magmas or planet
 
 Partition coefficients may vary by several orders of magnitude even for the case of a single element entering a single mineral phase, as the conditions of crystallization are varied (2). As the Nernst partition coefficient (Di, defined as [ilmineral/[ilmelt]) is related to the equilibrium constant for an appropriate exchange or fusion reaction (4,5), much of this variation can be attributed to the combined effects of pressure (P), temperature (T), and phase composition. The importance of these variables is widely recognized and yet the quantitative links between them and partition coefficients are poorly understood. Consequently, although most processes of chemical differentiation occur under conditions of varying P, T, and composition, a lack of understanding of their effects obliges geochemists to adopt a largely empirical approach using constant average Di values in modeling.
 
-### 3. Site-ordering effects on element partitioning during rapid solidification of alloys
+### 3. Site-ordering effects on element partitioning during rapid solidification of alloys (Nature, 1996)
 
 - https://doi.org/10.1038/383150a0
 
 WHEN an alloy solidifies, the component elements are often redistributed between the solid and liquid phases, so that the composition of the growing solid differs from that of the liquid. This effect, known as solute partitioning1, is the main cause of inhomogeneity in alloys, affecting both the nature and the mechanical properties (for example, brittleness) of the solidified material. If solidification is rapid, the solid-liquid interface is no longer in equilibrium, and it is generally accepted—and has been demonstrated2 for solid solutions—that this gives rise to reduced partitioning, in the limit leading to a solid having the same composition as the liquid through a process known as 'solute trapping'3. We have recently argued4 on theoretical grounds that, when the solidifying phase shows site ordering, the partitioning behaviour can be considerably more complex: rapid solidification might lead to increased partitioning, a change in the direction of partitioning, or an absence of partitioning at solidification rates much lower than expected. Here we report the experimental verification of this phenomenon by demonstrating inverted partitioning during rapid solidification of the intermetallic compound NiAl.
 
 
-### 4. Trace Element Partition Coefficient in Ionic Crystals
+### 4. Trace Element Partition Coefficient in Ionic Crystals  (Science, 1966)
 
 - https://www.science.org/doi/abs/10.1126/science.152.3723.767
 
