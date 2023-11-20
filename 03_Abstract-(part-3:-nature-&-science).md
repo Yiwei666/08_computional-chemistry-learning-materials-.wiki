@@ -28,7 +28,7 @@
 
 - MANY geochemical processes, such as crystallization of silicate magmas or planetary differentiation
 
-- coupled partitioning behavior, distribution of Au and As between hydrothermal fluid and pyrite, 
+- coupled partitioning behavior, distribution of Au and As between hydrothermal fluid and pyrite, Coupled partitioning of Au and As into pyrite controls formation of giant Au deposits, simple partitioning (and the underlying process of adsorption) is the major depositional process
 
 
 # 3. 论文摘要
