@@ -20,9 +20,13 @@
 
 通过数百万年的凝聚和分化过程，最终形成了我们今天所知的地球。
 
-# 2. 关键词
+# 2. 关键词句
 
+- element Partitioning, partition coefficients
 
+- the differentiation of the Earth, Highly siderophile elements (HSE), planet formation
+
+- MANY geochemical processes, such as crystallization of silicate magmas or planetary differentiation
 
 
 # 3. 论文摘要
@@ -31,7 +35,7 @@
 
 - https://www.science.org/doi/10.1126/science.1126690
 
-We segregated coexisting gabbroic and granitic melts by centrifuging them at high pressures and temperatures and measured the trace element compositions of the melts by laser ablation inductively coupled plasma mass spectrometry. Our results demonstrate that the effect of melt structure contributes about one order of magnitude to crystal/melt partition coefficients. Partitioning of alkali and alkaline earth elements strongly depends on field strength: Amphoteric and lone pair electron elements partition into the polymerized granitic melt; and rare earth, transition, and high field strength elements coordinated by nonbridging oxygens partition remarkably similar into the gabbroic melt. A regular solution model predicts these effects.
+We segregated coexisting gabbroic and granitic melts by centrifuging them at high pressures and temperatures and measured the trace element compositions of the melts by laser ablation inductively coupled plasma mass spectrometry. Our results demonstrate that the effect of melt structure contributes about one order of magnitude to crystal/melt partition coefficients. Partitioning of alkali and alkaline earth elements strongly depends on field strength: Amphoteric and lone pair electron elements partition into the polymerized granitic melt; and rare earth, transition, and high field strength elements coordinated by nonbridging oxygens partition remarkably similar into the gabbroic melt. A regular solution model predicts these effects. 
 
 🟢 Element partitioning between magmas and crystals is essential to the differentiation of the Earth. Early work on trace element partitioning related mineral/melt partition coefficients, D_crystal/melt, to the relative ionic radii of the trace and major elements (1, 2) and to melt composition (3, 4). The melt compositional term was simplified by normalizing to the partitioning of a major cation (3). By ascribing ideal mixing to the mineral component, which expresses the behavior of the major cation in the melt, trace element partitioning can be formulated in terms of the lattice strain model (2, 5). This model defines a parabolic relationship between cation radius and partition coefficients that is specified by the effective Young's modulus, E, the partition coefficient, D0, and the cation radius, r0, relevant to the strain-free state. Although D0 is dependent on melt composition, melt composition itself is not an explicit variable. Attempts to explicitly include melt composition in the lattice strain model were limited to specific compositional parameters such as H2O content (6) and Fe/Mg ratio (7). Studies of coexisting silicate melts (8, 9) and mineral-melt systems suggest a strong dependence of crystal-melt partitioning on melt composition (10–15), but a general model for this dependence remains to be formulated.
 
