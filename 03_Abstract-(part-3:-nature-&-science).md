@@ -109,6 +109,11 @@ Highly siderophile elements (HSE), including platinum, provide powerful geochemi
 
 高铁亲和元素（HSE），包括铂，为研究行星形成提供了强大的地球化学工具。地球核心形成后的晚期陨石成分追加被认为是地幔HSE的主要来源。然而，核心形成也可能对地幔的HSE含量有所贡献。我们通过激光加热金刚石夹具实验获得的铂金属-硅酸盐分配系数测量结果表明，在高压和高温下，铂的分配到金属中较低。因此，地幔在核-幔分化后可能富集了铂。结合这些结果并同时考虑其他地球化学约束的核心形成模型导致地幔中存在过量的铂。因此，需要后续的过程，如铁析出或硫化物分离，来去除过量的铂并解释地幔现代HSE特征。这种富含铂的地幔的痕迹可能解释了富含186Os的洋岛玄武岩熔岩。
 
+### 8. Solid–liquid iron partitioning in Earth’s deep mantle（Nature, 2012）
+
+- https://www.nature.com/articles/nature11294
+
+Melting processes in the deep mantle have important implications for the origin of the deep-derived plumes believed to feed hotspot volcanoes such as those in Hawaii[1](https://www.nature.com/articles/nature11294#ref-CR1). They also provide insight into how the mantle has evolved, geochemically and dynamically, since the formation of Earth[2](https://www.nature.com/articles/nature11294#ref-CR2). Melt production in the shallow mantle is quite well understood, but deeper melting near the core–mantle boundary remains controversial. Modelling the dynamic behaviour of deep, partially molten mantle requires knowledge of the density contrast between solid and melt fractions. Although both positive and negative melt buoyancies can produce major chemical segregation between different geochemical reservoirs, each type of buoyancy yields drastically different geodynamical models. Ascent or descent of liquids in a partially molten deep mantle should contribute to surface volcanism or production of a deep magma ocean, respectively. We investigated phase relations in a partially molten chondritic-type material under deep-mantle conditions. Here we show that the iron partition coefficient between aluminium-bearing (Mg,Fe)SiO3 perovskite and liquid is between 0.45 and 0.6, so iron is not as incompatible with deep-mantle minerals as has been reported previously[3](https://www.nature.com/articles/nature11294#ref-CR3). Calculated solid and melt density contrasts suggest that melt generated at the core–mantle boundary should be buoyant, and hence should segregate upwards. In the framework of the magma oceans induced by large meteoritic impacts on early Earth, our results imply that the magma crystallization should push the liquids towards the surface and form a deep solid residue depleted in incompatible elements.
 
 
 
