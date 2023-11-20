@@ -50,7 +50,7 @@ The differentiation of the Earth is crucial for the development of its geologica
 
 # 3. 论文摘要
 
-### 1. Element Partitioning: The Role of Melt Structure and Composition
+### 1. Element Partitioning: The Role of Melt Structure and Composition  (Science, 2006)
 
 - https://www.science.org/doi/10.1126/science.1126690
 
@@ -62,7 +62,7 @@ In this study, we investigated partitioning of 45 elements between coexisting ga
 
 CONCLUSION: Our data imply that a significant change in the shape of the lattice-strain model parabola will result for the alkalis. To quantify this effect, we used data sets of Dcpx/basalt (30, 31) for basalts analogous to the gabbroic melt of experiment Z10 and combine Dcpx/basalt with our Dbasalt/granite. The site parameters for monovalent cations calculated from Dcpx/granite with respect to Dcpx/basalt are characterized by a Young's modulus decreased by 16 to 35% and by a strain-free partition coefficient D0 increased by a factor of 2. This softening of the site is attributed to the effect of melt composition. For the cations coordinated to NBOs, the effect of melt composition will increase Dcrystal/melt, Do, and hence the position of the parabola with respect to the D coordinate (1, 5) by one order of magnitude when changing from basaltic to granitic melt compositions. This effect acts in concert with the changes in crystal composition that occur as a consequence of the change in melt composition. Melt composition will play a key role for elements whose crystal/melt partition coefficients are close to unity, because they may change from compatible to incompatible as a function of melt composition. Because of the relative uniformity of partition coefficients for traces of Ca, Mg, RE, transition, and high field strength elements, melt composition does not strongly affect the relative partition coefficients of these elements. The latter are in general well characterized by models describing relative crystal-melt partition coefficients solely in terms of crystal lattice strain, but to quantify individual partition coefficients an explicit melt compositional term such as in Eq. 4 is necessary. Gross exceptions to the above generality are Pb (Fig. 2), for which Dgabbro/granite is as much as two orders of magnitude different from other divalent cations, and to a lesser extent Ba, Zn, and Sn. Among the NBO-coordinated cations, variations of Dbasalt/granite up to a factor of 2 exist, a non-negligible effect in the context of geochemical melting models.
 
-### 2. Prediction of crystal–melt partition coefficients from elastic moduli
+### 2. Prediction of crystal–melt partition coefficients from elastic moduli  (Nature, 1994)
 
 - https://doi.org/10.1038/372452a0
 
