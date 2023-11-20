@@ -38,3 +38,16 @@ The high-pressure solubility in silicate liquids of moderately siderophile ‘ir
 
 The high abundance of both nickel and cobalt and the chondritic Ni/Co ratio found in samples derived from the Earth's mantle are at odds with results from laboratory-based partitioning experiments conducted at pressures up to 27 GPa ([refs 1](https://www.nature.com/articles/19287#ref-CR1),[2](https://www.nature.com/articles/19287#ref-CR2)). The laboratory results predict that the mantle should have a much lower abundance of both Ni and Co and a considerably lower Ni/Co ratio owing to the preferential partitioning of these elements into the iron core. Two models have been put forward to explain these discrepancies: homogeneous accretion[3](https://www.nature.com/articles/19287#ref-CR3),[6](https://www.nature.com/articles/19287#ref-CR6) (involving changes of the Ni and Co partition coefficients with oxygen and sulphur fugacities, pressure and temperature) and heterogeneous accretion[7](https://www.nature.com/articles/19287#ref-CR7),[9](https://www.nature.com/articles/19287#ref-CR9) (the addition of chondritic meteorites to the mantle after core formation was almost complete). Here we report diamond-cell experiments on the partitioning of Ni and Co between the main lower-mantle mineral ((Mg,Fe)SiO3-perovskite) and an iron-rich metal alloy at pressures up to 80 GPa (corresponding to a depth of ∼1,900 km). Our results show that both elements become much less siderophilic with increasing pressure, such that the abundance of both Ni and Co and the Ni/Co ratio observed in samples derived from the Earth's mantle appear to indeed be consistent with a homogeneous accretion model.
 
+### 7. Geochemistry of mantle–core differentiation at high pressure  (Nature, 1996)
+
+- https://www.nature.com/articles/381686a0
+
+THE apparent excess of siderophile (iron-Ioving) elements in the Earth's mantle has been a long-standing enigma in the geochemistry of mantle–core differentiation1,2. Although current models have proved successful in explaining some aspects of this problem3–7, important questions remain. In particular, the mantle's near-chondritic ratio of nickel to cobalt (close to that expected for the material from which the Earth formed) is hard to explain, given the markedly different ambient-pressure partitioning behaviour of these elements between iron-alloy and silicate melts3–8. Here we report experimental results which show that both elements become less siderophile with pressure, but the effect is much more pronounced for Ni, so that the partition coefficients of the two elements become essentially equivalent at an extrapolated pressure of ∼28 GPa. The absolute and relative abundances of Ni and Co in the mantle are therefore consistent with alloy–silicate chemical equilibrium at high pressure, indicating that core formation may have taken place in a magma ocean with a depth of 750–1,100 km. We also find that, unlike Ni and Co, sulphur becomes more siderophile with pressure. Sulphur's increased affinity for iron with depth could make it the dominant light element in the Earth's core.
+
+
+
+
+
+
+
+
