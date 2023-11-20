@@ -101,7 +101,7 @@ Platinum group elements are invaluable tracers for planetary accretion and diffe
 
 白金族元素是行星凝聚和分化以及PGE硫化物矿床形成的无价追踪器。先前的实验室测定PGE的硫化物液-玄武岩熔体分配系数（）的值为102-109，地球化学和宇宙化学学会接受了>105的值。在这里，我们在1 GPa和1,400°C下进行测量，并发现随着硫化物液中Pt和Pd浓度从60 ppm和26 ppm增加到21,000 ppm和7,000 ppm，分别增加到3,500至3.5×105和1,800至7×105，暗示了Pt和Pd分配的非亨利行为。使用2,000-6,000的值很好地解释了地球幔岩和中洋脊玄武岩的Pt和Pd系统。我们的研究结果表明，在使用PGE追踪行星岩浆过程时，需要重新评估PGE的行为。
 
-### 7. Reconciling metal–silicate partitioning and late accretion in the Earth
+### 7. Reconciling metal–silicate partitioning and late accretion in the Earth (Nature communication, 2021)
 
 - https://doi.org/10.1038/s41467-021-23137-5
 
