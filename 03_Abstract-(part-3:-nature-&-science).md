@@ -22,15 +22,16 @@
 
 # 2. 关键词句
 
-- element Partitioning, partition coefficients, chemical differentiation, partitioning behaviour
+- element Partitioning, partition coefficients, 
 
-- the differentiation of the Earth, Highly siderophile elements (HSE), planet formation
+- the differentiation of the Earth, Highly siderophile elements (HSE), planet formation, core-mantle differentiation
 
-- MANY geochemical processes, such as crystallization of silicate magmas or planetary differentiation
+- chemical differentiation, partitioning behaviour, planetary magmatic processes
 
 - coupled partitioning behavior, distribution of Au and As between hydrothermal fluid and pyrite, Coupled partitioning of Au and As into pyrite controls formation of giant Au deposits, simple partitioning (and the underlying process of adsorption) is the major depositional process
 
-- Platinum group elements are invaluable tracers for planetary accretion and differentiation and the formation of PGE sulfide deposits. planetary magmatic processes
+- Platinum group elements are invaluable tracers for planetary accretion and differentiation and the formation of PGE sulfide deposits. MANY geochemical processes, such as crystallization of silicate magmas or planetary differentiation. Late accretion of chondritic components to Earth after core formation has been invoked as the main source of mantle HSE. 
+
 
 # 3. 论文摘要
 
