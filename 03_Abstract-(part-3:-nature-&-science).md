@@ -84,7 +84,7 @@ WHEN an alloy solidifies, the component elements are often redistributed between
 Partition coefficients of monovalent trace ions between liquids and either solid NaNO3 or KCl were determined. The isotropic elastic model of ionic crystals was used for calculating the energy change caused by the ionic substitutions. The observed values of partition coefficients in KCl are in good agreement with calculated values.
 
 
-### 5. Coupled partitioning of Au and As into pyrite controls formation of giant Au deposits
+### 5. Coupled partitioning of Au and As into pyrite controls formation of giant Au deposits (Sci Adv, 2019)
 
 - https://www.science.org/doi/10.1126/sciadv.aav5891
 
@@ -93,7 +93,7 @@ The giant Carlin-type Au deposits (Nevada, USA) contain gold hosted in arsenic-r
 卡林型金矿床（美国内华达州）含有富含砷的铁硫化物（黄铁矿）中的金，但控制这些热液系统中金的封存过程尚不明确。在这里，我们提出了一项实验研究，研究了在类似卡林型金矿床条件下金和砷在热液流体和黄铁矿之间的分布。我们发现，金从流体中强烈地分配到新形成的黄铁矿中，取决于砷浓度，而这两种微量元素的耦合分配行为对金的沉淀至关重要。基于我们实验获得的分配系数，我们制定了一个质量平衡模型，显示在这些系统中，简单的分配（以及底层的吸附过程）是主要的沉积过程。我们的研究结果有助于解释为什么卡林型金矿床中的黄铁矿能够如此高效地从热液流体中清除金，形成巨大的矿床。
 
 
-### 6. Breaking of Henry’s law for sulfide liquid–basaltic melt partitioning of Pt and Pd
+### 6. Breaking of Henry’s law for sulfide liquid–basaltic melt partitioning of Pt and Pd (Nat Commun, 2021)
 
 - https://www.nature.com/articles/s41467-021-26311-x
 
@@ -101,7 +101,7 @@ Platinum group elements are invaluable tracers for planetary accretion and diffe
 
 白金族元素是行星凝聚和分化以及PGE硫化物矿床形成的无价追踪器。先前的实验室测定PGE的硫化物液-玄武岩熔体分配系数（）的值为102-109，地球化学和宇宙化学学会接受了>105的值。在这里，我们在1 GPa和1,400°C下进行测量，并发现随着硫化物液中Pt和Pd浓度从60 ppm和26 ppm增加到21,000 ppm和7,000 ppm，分别增加到3,500至3.5×105和1,800至7×105，暗示了Pt和Pd分配的非亨利行为。使用2,000-6,000的值很好地解释了地球幔岩和中洋脊玄武岩的Pt和Pd系统。我们的研究结果表明，在使用PGE追踪行星岩浆过程时，需要重新评估PGE的行为。
 
-### 7. Reconciling metal–silicate partitioning and late accretion in the Earth (Nature communication, 2021)
+### 7. Reconciling metal–silicate partitioning and late accretion in the Earth (Nat Commun, 2021)
 
 - https://doi.org/10.1038/s41467-021-23137-5
 
