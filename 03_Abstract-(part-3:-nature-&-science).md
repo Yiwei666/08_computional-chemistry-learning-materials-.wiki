@@ -169,3 +169,15 @@ Core formation on the Earth and Mars involved the physical separation of metal a
 The equilibrium iron isotope fractionation between lower mantle minerals and metallic iron at core-mantle boundary conditions can be evaluated from the high-pressure 57Fe partial vibrational density of states determined by synchrotron inelastic nuclear resonant x-ray scattering spectroscopy using a diamond anvil. Ferropericlase [(Mg,Fe)O] and (Fe,Mg)SiO3–post-perovskite are enriched in heavy iron isotopes relative to metallic iron at ultrahigh pressures, as opposed to the equilibrium iron isotope fractionation between these compounds at low pressure. The enrichment of Earth and Moon basalts in heavy iron isotopes relative to those from Mars and asteroid Vesta can be explained by the equilibrium iron isotope fractionation during the segregation of Earth's core and the assumption that Earth was already differentiated before the Moon-forming “giant impact.”
 
 
+### 17. Partitioning of palladium at high pressures and temperatures during core formation  (Nature Geosci, 2008)
+
+- https://www.nature.com/articles/ngeo180
+
+
+An early equilibration of the Earth’s mantle with the metals that later formed the core may explain the concentrations of iron-loving (siderophile) elements in the mantle. However, a subset of these elements, the highly siderophile elements including palladium, are present in greater concentrations than expected. Moreover, their relative ratios are similar to those found in chondrites, that is, primitive solar-system materials[1](https://www.nature.com/articles/ngeo180#ref-CR1),[2](https://www.nature.com/articles/ngeo180#ref-CR2),[3](https://www.nature.com/articles/ngeo180#ref-CR3),[4](https://www.nature.com/articles/ngeo180#ref-CR4). On the basis of very high partition coefficients for these elements derived from experiments at low pressures and temperatures (for example, a coefficient for palladium >104), it has been argued that the high mantle concentrations of the highly siderophile elements and also of volatile elements originated from the addition of chondritic material after core formation as a ‘late veneer’[1](https://www.nature.com/articles/ngeo180#ref-CR1),[2](https://www.nature.com/articles/ngeo180#ref-CR2),[3](https://www.nature.com/articles/ngeo180#ref-CR3),[4](https://www.nature.com/articles/ngeo180#ref-CR4). Here we present experiments at higher pressures and temperatures that approximate the conditions of early Earth, and find much lower partition coefficients for palladium, about 480, consistent with an equilibration scenario. This obviates the need for a late veneer to explain the terrestrial-mantle palladium content, and calls into question traditional explanations for the origin of the Earth’s volatile elements.
+
+
+
+
+
+
