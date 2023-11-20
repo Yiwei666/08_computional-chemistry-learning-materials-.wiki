@@ -135,3 +135,20 @@ The abundances of the highly siderophile elements as well as their relative prop
 
 Highly siderophile elements (HSEs) are strongly depleted in the bulk silicate Earth (BSE) but are present in near-chondritic relative abundances. The conventional explanation is that the HSEs were stripped from the mantle by the segregation of metal during core formation but were added back in near-chondritic proportions by late accretion, after core formation had ceased. Here we show that metal-silicate equilibration and segregation during Earth’s core formation actually increased HSE mantle concentrations because HSE partition coefficients are relatively low at the high pressures of core formation within Earth. The pervasive exsolution and segregation of iron sulfide liquid from silicate liquid (the “Hadean matte”) stripped magma oceans of HSEs during cooling and crystallization, before late accretion, and resulted in slightly suprachondritic palladium/iridium and ruthenium/iridium ratios.
 
+
+### 12. The critical role of magma degassing in sulphide melt mobility and metal enrichment  (Nat Commun, 2022)
+
+- https://doi.org/10.1038/s41467-022-30107-y
+
+Much of the world’s supply of battery metals and platinum group elements (PGE) comes from sulphide ore bodies formed in ancient sub-volcanic magma plumbing systems. Research on magmatic sulphide ore genesis mainly focuses on sulphide melt-silicate melt equilibria. However, over the past few years, increasing evidence of the role of volatiles in magmatic sulphide ore systems has come to light. High temperature-high pressure experiments presented here reveal how the association between sulphide melt and a fluid phase may facilitate the coalescence of sulphide droplets and upgrade the metal content of the sulphide melt. We propose that the occurrence of a fluid phase in the magma can favour both accumulation and metal enrichment of a sulphide melt segregated from this magma, independent of the process producing the fluid phase. Here we show how sulphide-fluid associations preserved in the world-class Noril’sk-Talnakh ore deposits, in Polar Siberia, record the processes demonstrated experimentally.
+
+
+
+
+
+
+
+
+
+
+
