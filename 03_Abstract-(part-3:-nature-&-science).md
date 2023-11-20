@@ -149,7 +149,11 @@ Much of the world’s supply of battery metals and platinum group elements (PGE)
 
 Noble gas isotopes in plumes require a source of primitive volatiles largely isolated in the Earth for 4.5 Gyrs. Among the proposed reservoirs, the core is gaining interest in the absence of robust geochemical and geophysical evidence for a mantle source. This is supported by partitioning data showing that sufficient He and Ne could have been incorporated into the core to source plumes today. Here we perform ab initio calculations on the partitioning of He, Ne, Ar, Kr and Xe between liquid iron and silicate melt under core forming conditions. For He our results are consistent with previous studies allowing for substantial amounts of He in the core. In contrast, the partition coefficient for Ne is three orders of magnitude lower than He. This very low partition coefficient would result in a 3He/22Ne ratio of ~103 in the core, far higher than observed in ocean island basalts (OIBs). We conclude that the core is not the source of noble gases in OIBs.
 
+### 14. Terrestrial Accretion Under Oxidizing Conditions (Science, 2013)
 
+- https://www.science.org/doi/10.1126/science.1227923
+
+The abundance of siderophile elements in the mantle preserves the signature of core formation. On the basis of partitioning experiments at high pressure (35 to 74 gigapascals) and high temperature (3100 to 4400 kelvin), we demonstrate that depletions of slightly siderophile elements (vanadium and chromium), as well as moderately siderophile elements (nickel and cobalt), can be produced by core formation under more oxidizing conditions than previously proposed. Enhanced solubility of oxygen in the metal perturbs the metal-silicate partitioning of vanadium and chromium, precluding extrapolation of previous results. We propose that Earth accreted from materials as oxidized as ordinary or carbonaceous chondrites. Transfer of oxygen from the mantle to the core provides a mechanism to reduce the initial magma ocean redox state to that of the present-day mantle, reconciling the observed mantle vanadium and chromium concentrations with geophysical constraints on light elements in the core.
 
 
 
