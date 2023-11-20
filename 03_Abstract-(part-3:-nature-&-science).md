@@ -28,6 +28,8 @@
 
 - MANY geochemical processes, such as crystallization of silicate magmas or planetary differentiation
 
+- coupled partitioning behavior, distribution of Au and As between hydrothermal fluid and pyrite, 
+
 
 # 3. 论文摘要
 
