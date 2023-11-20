@@ -22,7 +22,7 @@
 
 # 2. 关键词句
 
-- element Partitioning, partition coefficients
+- element Partitioning, partition coefficients, chemical differentiation, partitioning behaviour
 
 - the differentiation of the Earth, Highly siderophile elements (HSE), planet formation
 
