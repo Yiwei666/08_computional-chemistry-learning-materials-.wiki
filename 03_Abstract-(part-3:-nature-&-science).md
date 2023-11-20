@@ -143,6 +143,11 @@ Highly siderophile elements (HSEs) are strongly depleted in the bulk silicate Ea
 Much of the world’s supply of battery metals and platinum group elements (PGE) comes from sulphide ore bodies formed in ancient sub-volcanic magma plumbing systems. Research on magmatic sulphide ore genesis mainly focuses on sulphide melt-silicate melt equilibria. However, over the past few years, increasing evidence of the role of volatiles in magmatic sulphide ore systems has come to light. High temperature-high pressure experiments presented here reveal how the association between sulphide melt and a fluid phase may facilitate the coalescence of sulphide droplets and upgrade the metal content of the sulphide melt. We propose that the occurrence of a fluid phase in the magma can favour both accumulation and metal enrichment of a sulphide melt segregated from this magma, independent of the process producing the fluid phase. Here we show how sulphide-fluid associations preserved in the world-class Noril’sk-Talnakh ore deposits, in Polar Siberia, record the processes demonstrated experimentally.
 
 
+### 13. Primitive noble gases sampled from ocean island basalts cannot be from the Earth’s core  (Nat Commun, 2022)
+
+- https://doi.org/10.1038/s41467-022-31588-7
+
+Noble gas isotopes in plumes require a source of primitive volatiles largely isolated in the Earth for 4.5 Gyrs. Among the proposed reservoirs, the core is gaining interest in the absence of robust geochemical and geophysical evidence for a mantle source. This is supported by partitioning data showing that sufficient He and Ne could have been incorporated into the core to source plumes today. Here we perform ab initio calculations on the partitioning of He, Ne, Ar, Kr and Xe between liquid iron and silicate melt under core forming conditions. For He our results are consistent with previous studies allowing for substantial amounts of He in the core. In contrast, the partition coefficient for Ne is three orders of magnitude lower than He. This very low partition coefficient would result in a 3He/22Ne ratio of ~103 in the core, far higher than observed in ocean island basalts (OIBs). We conclude that the core is not the source of noble gases in OIBs.
 
 
 
