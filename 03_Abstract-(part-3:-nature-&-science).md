@@ -47,6 +47,8 @@ The giant Carlin-type Au deposits (Nevada, USA) contain gold hosted in arsenic-r
 
 Platinum group elements are invaluable tracers for planetary accretion and differentiation and the formation of PGE sulfide deposits. Previous laboratory determinations of the sulfide liquid–basaltic melt partition coefficients of PGE () yielded values of 102–109, and values of >105 have been accepted by the geochemical and cosmochemical society. Here we perform measurements of at 1 GPa and 1,400 °C, and find that increase respectively from 3,500 to 3.5 × 105 and 1,800 to 7 × 105, as the Pt and Pd concentration in the sulfide liquid increases from 60 to 21,000 ppm and 26 to 7,000 ppm, respectively, implying non-Henrian behavior of the Pt and Pd partitioning. The use of values of 2,000–6,000 well explains the Pt and Pd systematics of Earth’s mantle peridotites and mid-ocean ridge basalts. Our findings suggest that the behavior of PGE needs to be reevaluated when using them to trace planetary magmatic processes.
 
+白金族元素是行星凝聚和分化以及PGE硫化物矿床形成的无价追踪器。先前的实验室测定PGE的硫化物液-玄武岩熔体分配系数（）的值为102-109，地球化学和宇宙化学学会接受了>105的值。在这里，我们在1 GPa和1,400°C下进行测量，并发现随着硫化物液中Pt和Pd浓度从60 ppm和26 ppm增加到21,000 ppm和7,000 ppm，分别增加到3,500至3.5×105和1,800至7×105，暗示了Pt和Pd分配的非亨利行为。使用2,000-6,000的值很好地解释了地球幔岩和中洋脊玄武岩的Pt和Pd系统。我们的研究结果表明，在使用PGE追踪行星岩浆过程时，需要重新评估PGE的行为。
+
 ### 7. Reconciling metal–silicate partitioning and late accretion in the Earth
 
 - https://doi.org/10.1038/s41467-021-23137-5
