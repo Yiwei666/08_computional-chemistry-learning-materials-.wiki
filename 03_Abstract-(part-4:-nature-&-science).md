@@ -1,3 +1,5 @@
+- 主要是2000年之前发表在Nature、Science上有关Element partitioning论文
+
 ### 1. Partitioning of Tungsten and Molybdenum Between Metallic Liquid and Silicate Melt   (Science, 1995)
 
 - https://www.science.org/doi/abs/10.1126/science.270.5239.1186
