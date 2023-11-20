@@ -30,6 +30,7 @@
 
 - coupled partitioning behavior, distribution of Au and As between hydrothermal fluid and pyrite, Coupled partitioning of Au and As into pyrite controls formation of giant Au deposits, simple partitioning (and the underlying process of adsorption) is the major depositional process
 
+- Platinum group elements are invaluable tracers for planetary accretion and differentiation and the formation of PGE sulfide deposits. planetary magmatic processes
 
 # 3. 论文摘要
 
