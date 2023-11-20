@@ -12,3 +12,9 @@ The "excess" of siderophile elements in Earth's mantle is a long-standing proble
 - https://doi.org/10.1126/science.264.5164.1442
 
 The abundances of siderophile elements in the Earth's silicate mantle are too high for the mantle to have been in equilibrium with iron in the core if equilibrium occurred at low pressures and temperatures. It has been proposed that this problem may be solved if equilibrium occurred at high pressures and temperatures. Experimental determination of the distribution of siderophile elements between liquid metal and liquid silicate at 100 kilobar and 2000°C demonstrates that it is unlikely that siderophile element abundances were established by simple metal-silicate equilibrium, which indicates that the segregation of the core from the mantle was a complex process.
+
+### 3. Noble Gas Partitioning Between Metal and Silicate Under High Pressures
+
+- https://doi.org/10.1126/science.259.5096.788
+
+Measurements of noble gas (helium, neon, argon, krypton, and xenon) partitioning between silicate melt and iron melt under pressures up to 100 kilobars indicate that the partition coefficients are much less than unity and that they decrease systematically with increasing pressure. The results suggest that the Earth's core contains only negligible amounts of noble gases if core separation took place under equilibrium conditions.
