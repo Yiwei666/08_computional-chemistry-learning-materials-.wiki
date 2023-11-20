@@ -20,6 +20,21 @@
 
 通过数百万年的凝聚和分化过程，最终形成了我们今天所知的地球。
 
+The differentiation of the Earth refers to the process by which the Earth's interior became layered with distinct compositional and physical zones. This process occurred early in the planet's history, primarily through the separation of materials based on their density. Here's a brief overview:
+
+* Core Formation: The heaviest elements, such as iron and nickel, migrated toward the center of the Earth due to their higher density. This process formed the Earth's metallic core. The outer core is molten, while the inner core is solid due to intense pressure.
+
+* Mantle Formation: Lighter elements, including silicates and other rocky materials, remained in the outer layers, forming the Earth's mantle. The mantle is mostly solid but has pockets of semi-molten rock that contribute to processes like plate tectonics.
+
+* Crust Formation: The lightest materials, including silicate rocks, moved toward the surface, forming the Earth's crust. The crust is divided into the rigid plates that float on the semi-fluid asthenosphere, and it's where geological processes like volcanic activity and mountain building occur.
+
+This differentiation process led to the formation of the Earth's distinct layers: the solid inner core, the molten outer core, the solid mantle, and the solid and rigid crust.
+
+The differentiation of the Earth is crucial for the development of its geological and geophysical processes, including the generation of a magnetic field, plate tectonics, and the overall structure of the planet.
+
+
+
+
 # 2. 关键词句
 
 - element Partitioning, partition coefficients, 
