@@ -1,4 +1,4 @@
-### 1. Ab initio chemical potentials of solid and liquid solutions and the chemistry of the Earth’s core
+### 1. Ab initio chemical potentials of solid and liquid solutions and the chemistry of the Earth’s core  (JCP, 2002)
 
 - https://doi.org/10.1063/1.1464121
 
