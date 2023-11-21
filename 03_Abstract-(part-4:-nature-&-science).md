@@ -65,11 +65,11 @@ CHROMIUM, vanadium and manganese are present in similar abundances in the Earth'
 Liquid metal—liquid silicate partition coefficients for several elements at 100 kilobars and temperatures up to about 3000 kelvin in carbon capsules experimentally converge on unity with increasing temperature. The sense of change of the partition coefficients with temperature resembles the extrapolation of Murthy and may partially contribute to, but by no means provide a complete resolution of, the "excess" siderophile problem in the Earth's mantle. Sulfur and perhaps carbon successfully compete with oxygen for sites in the metallic liquid at these temperatures and pressures. This observation casts doubt upon the hypothesis that oxygen is the light element in the Earth's core.
 
 
-### 11. 
+### 11. Effect of pressure on rare earth element partition coefficients in common magmas  (Nature, 1983)
 
-- 
+- https://doi.org/10.1038/305414a0
 
-
+Geochemical modelling of magma generation and crystal fractionation processes at pressures corresponding to those of the lower crust1 and upper mantle2 is critically dependent on the trace element partition coefficients used in the calculations. The effects of temperature and melt composition on partition coefficients are reasonably well established3,4, but the possible effect of pressure has not been closely evaluated, apart from some work on nickel partitioning5. Rare earth elements (REE) are important in geochemical modelling, and the need for data on the pressure effect on REE partitioning has been pointed out3. We have done a series of experiments in which the role of pressure was isolated from that of temperature and melt composition (or melt structure), and we are able to demonstrate a systematic increase in La, Sm, Ho and Lu partition coefficients for sphene/silicate liquid and clinopyroxene/silicate liquid as pressure increases from 7.5 to 30 kbar.
 
 
 
