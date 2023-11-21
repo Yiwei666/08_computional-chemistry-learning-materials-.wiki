@@ -206,9 +206,18 @@ Hydrous fluids released from subducting oceanic lithosphere fuel arc magmatism a
 Hydrogen is one of the possible alloying elements in the Earth’s core, but its siderophile (iron-loving) nature is debated. Here we experimentally examined the partitioning of hydrogen between molten iron and silicate melt at 30–60 gigapascals and 3100–4600 kelvin. We find that hydrogen has a metal/silicate partition coefficient DH ≥ 29 and is therefore strongly siderophile at conditions of core formation. Unless water was delivered only in the final stage of accretion, core formation scenarios suggest that 0.3–0.6 wt% H was incorporated into the core, leaving a relatively small residual H2O concentration in silicates. This amount of H explains 30–60% of the density deficit and sound velocity excess of the outer core relative to pure iron. Our results also suggest that hydrogen may be an important constituent in the metallic cores of any terrestrial planet or moon having a mass in excess of ~10% of the Earth.
 
 
-### 22. 
+### 22. The Earth’s core as a reservoir of water  (Nat. Geosci, 2020)
+
+- https://doi.org/10.1038/s41561-020-0578-1
+
+Current estimates of the budget and distribution of water in the Earth have large uncertainties, most of which are due to the lack of information about the deep Earth. Recent studies suggest that the Earth could have gained a considerable amount of water during the early stages of its evolution from the hydrogen-rich solar nebula, and that a large amount of the water in the Earth may have partitioned into the core. Here we calculate the partitioning of water between iron and silicate melts at 20–135 GPa and 2,800–5,000 K, using ab initio molecular dynamics and thermodynamic integration techniques. Our results indicate a siderophile nature of water at core–mantle differentiation and core–mantle boundary conditions, which weakens with increasing temperature; nevertheless, we found that water always partitions strongly into the iron liquid under core-formation conditions for both reducing and oxidizing scenarios. The siderophile nature of water was also verified by an empirical-counting method that calculates the distribution of hydrogen in an equilibrated iron and silicate melt. We therefore conclude that the Earth’s core may act as a large reservoir that contains most of the Earth’s water. In addition to constraining the accretion models of volatile delivery, the findings may partially account for the low density of the Earth’s core implied by measured seismic velocities.
+
+
+### 23. 
 
 - 
+
+
 
 
 
