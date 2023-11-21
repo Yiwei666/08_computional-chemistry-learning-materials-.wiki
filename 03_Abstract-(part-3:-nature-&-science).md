@@ -213,7 +213,14 @@ Hydrogen is one of the possible alloying elements in the Earth’s core, but its
 Current estimates of the budget and distribution of water in the Earth have large uncertainties, most of which are due to the lack of information about the deep Earth. Recent studies suggest that the Earth could have gained a considerable amount of water during the early stages of its evolution from the hydrogen-rich solar nebula, and that a large amount of the water in the Earth may have partitioned into the core. Here we calculate the partitioning of water between iron and silicate melts at 20–135 GPa and 2,800–5,000 K, using ab initio molecular dynamics and thermodynamic integration techniques. Our results indicate a siderophile nature of water at core–mantle differentiation and core–mantle boundary conditions, which weakens with increasing temperature; nevertheless, we found that water always partitions strongly into the iron liquid under core-formation conditions for both reducing and oxidizing scenarios. The siderophile nature of water was also verified by an empirical-counting method that calculates the distribution of hydrogen in an equilibrated iron and silicate melt. We therefore conclude that the Earth’s core may act as a large reservoir that contains most of the Earth’s water. In addition to constraining the accretion models of volatile delivery, the findings may partially account for the low density of the Earth’s core implied by measured seismic velocities.
 
 
-### 23. 
+### 23. Low hydrogen contents in the cores of terrestrial planets  (Sci Adv, 2018)
+
+- https://doi.org/10.1126/sciadv.1701876
+
+Hydrogen has been thought to be an important light element in Earth’s core due to possible siderophile behavior during core-mantle segregation. We reproduced planetary differentiation conditions using hydrogen contents of 450 to 1500 parts per million (ppm) in the silicate phase, pressures of 5 to 20 GPa, oxygen fugacity varying within IW-3.7 and IW-0.2 (0.2 to 3.7 log units lower than iron-wüstite buffer), and Fe alloys typical of planetary cores. We report hydrogen metal-silicate partition coefficients of ~2 × 10−1, up to two orders of magnitude lower than reported previously, and indicative of lithophile behavior. Our results imply H contents of ~60 ppm in the Earth and Martian cores. A simple water budget suggests that 90% of the water initially present in planetary building blocks was lost during planetary accretion. The retained water segregated preferentially into planetary mantles.
+
+
+### 24. 
 
 - 
 
