@@ -220,9 +220,13 @@ Current estimates of the budget and distribution of water in the Earth have larg
 Hydrogen has been thought to be an important light element in Earth’s core due to possible siderophile behavior during core-mantle segregation. We reproduced planetary differentiation conditions using hydrogen contents of 450 to 1500 parts per million (ppm) in the silicate phase, pressures of 5 to 20 GPa, oxygen fugacity varying within IW-3.7 and IW-0.2 (0.2 to 3.7 log units lower than iron-wüstite buffer), and Fe alloys typical of planetary cores. We report hydrogen metal-silicate partition coefficients of ~2 × 10−1, up to two orders of magnitude lower than reported previously, and indicative of lithophile behavior. Our results imply H contents of ~60 ppm in the Earth and Martian cores. A simple water budget suggests that 90% of the water initially present in planetary building blocks was lost during planetary accretion. The retained water segregated preferentially into planetary mantles.
 
 
-### 24. 
+### 24. Helium in Earth’s early core  (Nature Geosci, 2013)
 
-- 
+- https://doi.org/10.1038/ngeo1959
+
+The observed escape of the primordial helium isotope, 3He, from the Earth’s interior indicates that primordial helium survived the energetic process of planetary accretion and has been trapped within the Earth to the present day. Two distinct reservoirs in the Earth’s interior have been invoked to account for variations in the 3He/4He ratio observed at the surface in ocean basalts: a conventional depleted mantle source and a deep, still enigmatic, source that must have been isolated from processing throughout Earth history. The Earth’s iron-based core has not been considered a potential helium source because partitioning of helium into metal liquid has been assumed to be negligible. Here we determine helium partitioning in experiments between molten silicates and iron-rich metal liquids at conditions up to 16 GPa and 3,000 K. Analyses of the samples by ultraviolet laser ablation mass spectrometry yield metal–silicate helium partition coefficients that range between 4.7×10−3 and 1.7×10−2 and suggest that significant quantities of helium may reside in the core. Based on estimated concentrations of primordial helium, we conclude that the early core could have incorporated enough helium to supply deep-rooted plumes enriched in 3He throughout the age of the Earth.
+
+
 
 
 
