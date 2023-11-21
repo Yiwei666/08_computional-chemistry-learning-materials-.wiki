@@ -199,3 +199,27 @@ Calculations of the energetics of terrestrial accretion indicate that the Earth 
 Hydrous fluids released from subducting oceanic lithosphere fuel arc magmatism and associated hydrothermal mineralization, including formation of porphyry copper deposits. Critical magma degassing parameters are the depth, chemistry and style of fluid release during magma ascent, notably the behaviour of chlorine, a key metal-transporting ligand. Currently, understanding is limited by restricted data on fluid-melt partitioning of chlorine as a function of pressure and magma chemistry, and the complex interplay between the two that occurs in polybaric magmatic systems. Here we present experimental determinations of chlorine partitioning as a function of fluid and melt composition at pressures from 50 to 800 MPa. We provide, for the first time, a quantitative understanding of chlorine and copper evolution that is valid for shallow, deep or transcrustal differentiation and degassing. Monte Carlo simulations using our new data reproduce the chemical evolution of melt inclusions from arc volcanoes and fluid inclusions from upper crustal intrusions and porphyry copper deposits. Our results not only provide a novel chemical framework for understanding magma degassing, but quantify the primacy of magmatic chlorine concentration at the point of fluid saturation in promoting efficient copper extraction from magmas.
 
 
+### 21. Experimental evidence for hydrogen incorporation into Earth’s core  (Nat Commun, 2021)
+
+- https://doi.org/10.1038/s41467-021-22035-0
+
+Hydrogen is one of the possible alloying elements in the Earth’s core, but its siderophile (iron-loving) nature is debated. Here we experimentally examined the partitioning of hydrogen between molten iron and silicate melt at 30–60 gigapascals and 3100–4600 kelvin. We find that hydrogen has a metal/silicate partition coefficient DH ≥ 29 and is therefore strongly siderophile at conditions of core formation. Unless water was delivered only in the final stage of accretion, core formation scenarios suggest that 0.3–0.6 wt% H was incorporated into the core, leaving a relatively small residual H2O concentration in silicates. This amount of H explains 30–60% of the density deficit and sound velocity excess of the outer core relative to pure iron. Our results also suggest that hydrogen may be an important constituent in the metallic cores of any terrestrial planet or moon having a mass in excess of ~10% of the Earth.
+
+
+### 22. 
+
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
