@@ -6,11 +6,11 @@ A general set of methods is presented for calculating chemical potentials in sol
 
 
 
-### 2. 
+### 2. The carbon content of Earth and its core  (PNAS, 2020)
 
-- 
+- https://www.pnas.org/doi/abs/10.1073/pnas.1919930117
 
-
+Earth’s core is likely the largest reservoir of carbon (C) in the planet, but its C abundance has been poorly constrained because measurements of carbon’s preference for core versus mantle materials at the pressures and temperatures of core formation are lacking. Using metal–silicate partitioning experiments in a laser-heated diamond anvil cell, we show that carbon becomes significantly less siderophile as pressures and temperatures increase to those expected in a deep magma ocean during formation of Earth’s core. Based on a multistage model of core formation, the core likely contains a maximum of 0.09(4) to 0.20(10) wt% C, making carbon a negligible contributor to the core’s composition and density. However, this accounts for ∼80 to 90% of Earth’s overall carbon inventory, which totals 370(150) to 740(370) ppm. The bulk Earth’s carbon/sulfur ratio is best explained by the delivery of most of Earth’s volatiles from carbonaceous chondrite-like precursors.
 
 
 
