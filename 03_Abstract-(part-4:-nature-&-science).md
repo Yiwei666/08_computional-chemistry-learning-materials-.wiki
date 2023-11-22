@@ -86,7 +86,7 @@ Knowledge of the composition of the Earth's core[1](https://www.nature.com/artic
 The solid inner core of the Earth and the liquid outer core consist mainly of iron[1](https://www.nature.com/articles/46758#ref-CR1) so that knowledge of the high-pressure thermodynamic properties of iron is important for understanding the Earth's deep interior. An accurate knowledge of the melting properties of iron is particularly important, as the temperature distribution in the core is relatively uncertain[2](https://www.nature.com/articles/46758#ref-CR2),[3](https://www.nature.com/articles/46758#ref-CR3),[4](https://www.nature.com/articles/46758#ref-CR4) and a reliable estimate of the melting temperature of iron at the pressure of the inner-core boundary would put a much-needed constraint on core temperatures. Here we used ab initio methods to compute the free energies of both solid and liquid iron, and we argue that the resulting theoretical melting curve competes in accuracy with those obtained from high-pressure experiments. Our results give a melting temperature of iron of ∼6,700 ± 600 K at the pressure of the inner-core boundary, consistent with some of the experimental measurements. Our entirely ab initio methods should also be applicable to many other materials and problems.
 
 
-### 14. Prediction of crystal–melt partition coefficients from elastic moduli
+### 14. Prediction of crystal–melt partition coefficients from elastic moduli  (Nature, 1994)
 
 - https://www.nature.com/articles/372452a0
 
