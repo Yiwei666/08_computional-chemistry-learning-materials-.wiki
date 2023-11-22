@@ -14,11 +14,11 @@ Earth’s core is likely the largest reservoir of carbon (C) in the planet, but 
 
 
 
-### 3. 
+### 3. Partitioning of trace elements between crystals and melts (2003)
 
-- 
+- https://doi.org/10.1016/S0012-821X(03)00129-8
 
-
+Advances in analytical geochemistry have made it possible to determine precisely the concentration of many trace elements and their isotopes in rocks. These data provide the cornerstone for geochemical models of the Earth and terrestrial planets. However, our understanding of how trace elements behave has not kept pace with the analytical advances. As a result, geochemists are often hampered in their interpretation of geochemical data by an incomplete knowledge of trace element partitioning under the conditions of interest. Through advances in trace element microbeam analysis it is now possible to determine partition coefficients experimentally under important conditions, such as during melting of the crust and mantle. This large body of experimental data can be used to investigate the fundamental controls on element partitioning. Simple continuum theories of elastic strain and point charges in crystal lattices, that account, respectively, for mismatch in ionic radius and ionic charge between the substituent trace ion and the lattice site on which it is accommodated, provide a very useful theoretical framework. This approach can be used as the basis for quantitative models of trace element partitioning, in terms of pressure, temperature, redox state and composition, and as a means of predicting partition coefficients for elements not routinely analysed. Experimental studies of partitioning are supported by atomistic computer simulations at zero K. Developments in computational techniques that enable direct simulation of high temperature and pressure mineral-melt partitioning will revolutionise the field in the near future. Use of novel, spectroscopic techniques to probe the structural environment of trace elements in crystals and glasses will provide valuable new data for computational and theoretical models. Extension of high temperature partitioning theory to ambient conditions is an essential step in understanding current climate change proxies, and tackling a host of environmental problems.
 
 
 
