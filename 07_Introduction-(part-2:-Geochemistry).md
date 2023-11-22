@@ -156,6 +156,18 @@ Although the techniques we shall present are fairly general, we do impose two re
 
 In developing the theoretical basis of our techniques, we define our technical aims in Sec. II by summarizing the standard thermodynamic relations describing phase equilibrium. The difference of chemical potentials of solute and solvent atoms, and the free energy change associated with the transmutation of solvent into solute are discussed in Sec. III. In Sec. IV, we then develop the ab initio techniques themselves. We shall explain how thermodynamic integration can be used to perform the solvent–solute transmutation so as to obtain the difference of chemical potentials in the liquid; we also describe the techniques for calculating chemical potentials in solid solutions, both in the harmonic approximation and using thermodynamic integration to handle anharmonicity. Section V presents our results for the case of S, O, and Si dissolved in solid and liquid Fe under Earth’s core conditions, and summarizes the implications of the results for the partitioning of these impurities between the inner and outer core and the chemical composition of the core. Discussion and conclusions are given in Sec. VI.
 
+我们在这里提出了一套技术，允许从头计算固体和液体溶液中的化学势，从而从头处理固液相之间的化学平衡。这些技术在许多化学物理领域可能都很重要，但我们认为它们在研究在极端条件下不同相之间杂质的分配的情况下尤为重要，而在这些条件下实验是困难或不可能的。作为这些技术强大性能的说明，我们将描述我们如何应用它们来研究地球核心的固体和液体部分之间的化学平衡。
+
+这里将介绍的技术是从基于电子密度泛函理论（DFT）的凝聚态物质的从头热力学的最新发展自然而然的续篇。多年来，DFT已被用于计算完美晶体的声子谱，从而很容易从中计算在谐振近似中的自由能和其他热力学量。已经有几份关于使用这种方法计算高温晶体热力学，包括使用DFT进行的固-固相平衡的DFT计算的报告。对于液体，从头热力学首次成为可能是通过DFT分子动力学模拟的Car–Parrinello技术，它立即提供了计算液体处于热平衡状态时的压力、内能和温度等量的方法。Sugino和Car首次实现了对固-液平衡的DFT处理，他们使用热力学积分计算了固体和液体硅的自由能，从而计算出了该材料的熔化性质。de Wijs等人对铝熔化的工作与此密切相关。我们最近报告了在广泛压力范围内对Fe（参考文献9、17和18）和Al（参考文献19）的自由能和熔化曲线的DFT计算；Jesson和Madden最近使用他们的‘‘轨道自由’’方法对Al的零压熔化性质进行了从头计算。Smargiassi和Car以及Smargiassi和Madden关于晶体中缺陷的形成自由能的工作也与我们这里要介绍的思想相关。
+
+热力学积分已成为计算从头自由能的液体和非谐固体的关键，因此也是处理固-液平衡的关键。它提供了计算从头系统与其自由能已知的参考模型系统之间的自由能差异的方法。我们将展示，它还是计算液体和非谐固体的从头化学势的关键，但在这里使用的方式略有不同。一种物种的化学势是当该物种的原子被添加到系统中时的自由能变化。两种物种的化学势差因此是当一种物种的原子被另一种物种的原子替代时的自由能变化，或者等效地，当一个原子被转变为另一个原子时的自由能变化。热力学积分在这里的作用是提供一种计算与这种转变相关的自由能变化的方法，我们将展示如何在实际的DFT模拟中实现这一点。这一通用方法与长期以来在经典模拟中使用的思想密切相关。可以在参考文献23中找到使用分子转变进行经典热力学积分计算水溶液中溶解自由能的最近例子，该文献提供了早期文献的参考文献。
+
+虽然我们将要介绍的技术相当通用，但目前我们确实对其施加了两个限制：首先，理论框架是为两组分混合物的情况而开发的；其次，其中一种成分以低浓度存在，但并非非常低，这一点将在第二节中进行澄清。因此，所设想的情境包括相对稀薄的固体和液体溶液共存。在化工行业和自然界中，有大量问题依赖于化学成分在共存相之间的分配，而从头计算化学势的能力应该能够以一种新的方式解决其中一些问题。我们发展这些技术的最初动机是更好地理解地球核心的化学性质，这是一个很好的例子，说明了在实验条件因温度（T; 6000 K！）和压力（p; 330 GPa！）极端而难以获取实验数据的情况下，从头计算能够提供信息的问题。地核主要由Fe组成，包括一个外部液体部分和一个内部固体部分。外核的密度低约6%，不能是纯Fe，宇宙化学和地球化学的论据显示，主要的轻杂质可能是S、O和Si。内核已经通过从外核结晶而在地质时间内增长，而在液体和固体之间的杂质分配对于理解核的演变和当代动力学至关重要。只有在理解了这种分配的情况下，才能解释内核/外核边界处密度不连续性的大小（约4.5％！参考文献29和30！），并且还为可能的化学组成提供了一个约束。我们将展示，我们用于计算化学势的从头技术如何为这个问题带来全新的视角。已经出现了这些计算的简要报告。
+
+在发展我们技术的理论基础时，我们在第二节中通过总结描述相平衡的标准热力学关系来定义我们的技术目标。在第三节中，讨论了溶质和溶剂原子的化学势差异以及将溶剂转变为溶质所伴随的自由能变化。在第四节中，我们进一步发展了从头技术本身。我们将解释如何使用热力学积分执行溶剂-溶质转变，以获得液体中化学势的差异；我们还描述了在谐振近似和使用热力学积分处理非谐振动的情况下计算固体溶液中化学势的技术。第五节呈现了在地球核心条件下S、O和Si溶解在Fe固体和液体中的情况的结果，并总结了这些结果对这些杂质在内外核之间分配以及核心化学组成的影响。讨论和结论在第六节中给出。
+
+
+
 
 ### 10. 
 
