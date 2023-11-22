@@ -43,7 +43,7 @@ The differentiation of the Earth is crucial for the development of its geologica
 
 - the differentiation of the Earth, Highly siderophile elements (HSE), planet formation, core-mantle differentiation
 
-- chemical differentiation, partitioning behaviour, planetary magmatic processes
+- chemical differentiation, partitioning behaviour, planetary magmatic processes,  the evolution and contemporary dynamics of the core
 
 - coupled partitioning behavior, distribution of Au and As between hydrothermal fluid and pyrite, Coupled partitioning of Au and As into pyrite controls formation of giant Au deposits, simple partitioning (and the underlying process of adsorption) is the major depositional process
 
