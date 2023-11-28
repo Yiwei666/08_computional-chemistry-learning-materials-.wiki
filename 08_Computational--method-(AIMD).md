@@ -2,7 +2,7 @@
 
 - https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b
 
-Computational methods
+Computational methods   
 
 DFT-based Born–Oppenheimer molecular dynamics (BOMD) simulations were carried out using the Quickstep module of the CP2K package[28](https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b#cit28) in which a Gaussian-typed basis is used to describe the wave functions while an auxiliary plane-wave basis is used to describe the electron density.[29](https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b#cit29) To account for the unpaired electron of OH*, spin-polarized DFT calculations were performed using the BLYP exchange–correlation functional.[30,31](https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b#cit30) Short MD simulations with the B3LYP hybrid functional were performed to check the effect of self-interaction error in the BLYP functional. Grimme's dispersion correction DFT-D3 with a zero damping function[32](https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b#cit32) was applied to account for weak dispersion interactions. A double zeta valence polarized (DZVP) Gaussian basis set[33](https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b#cit33) was chosen with the Goedecker–Teter–Hutter (GTH) norm conserving pseudopotentials[34,35](https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b#cit34) for core electrons. BOMD simulations were performed under the canonical (NVT) ensemble with a 1 fs time step. The temperature was set at 300 K via coupling to a Nose–Hoover[36](https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b#cit36) thermostat chain, with a time constant of 0.1 ps.
 
