@@ -30,7 +30,23 @@ The experimental mechanism for the formation of CdSe QDs in glass is based on th
 After the equilibration of systems using the classical MD simulations described above, we used the resulting configurations as a starting point for ab initio modeling at the density functional theory (DFT) level, using the Kohn–Sham formulation as implemented in the CP2K code. [(30)](javascript:void(0);) Simulations were run at the generalized gradient approximation level, employing the PBE exchange–correlation functional. [(31)](javascript:void(0);) The plane wave cutoff was set to 600 Ry. For Na, Cd, and Se, we used short-range molecularly optimized double-ζ single polarized basis sets (DZVP-MOLOPT-SR-GTH), while for O and Si we used a double-ζ single polarized basis set (DZVP-MOLOPT-GTH). [(32,33)](javascript:void(0);) After an initial geometry optimization with DFT, the resulting relaxed structure ([Figure ](https://pubs.acs.org/doi/full/10.1021/jacs.9b12073#fig1)[1](https://pubs.acs.org/doi/full/10.1021/jacs.9b12073#fig1)c) was used as the initial structure for the AIMD simulations. The structure was quenched from 500 to 300 K in steps of 50 K, with a total 10 ps AIMD run at a time step of 2 fs. The production run was conducted in the NVT ensemble at 300 K for 10 ps.
 
 
+### 3. Impeding 99Tc(IV) mobility in novel waste forms
 
+- https://www.nature.com/articles/ncomms12067
+
+Methods
+
+Density functional theory (DFT) parameters
+
+Spin-polarized DFT simulations were performed with periodic boundary conditions (3D PBC) as implemented in the CP2K package[37](https://www.nature.com/articles/ncomms12067#ref-CR37). The Perdew, Burke and Ernzerhof (PBE) generalized gradient approximation was used for the exchange-correlation functional[38](https://www.nature.com/articles/ncomms12067#ref-CR38). The core electrons were described by the norm-conserving pseudopotentials[39](https://www.nature.com/articles/ncomms12067#ref-CR39), while the valence wave functions were expanded in terms of double-zeta quality basis sets optimized for condensed systems to minimize linear dependencies and superposition errors[40](https://www.nature.com/articles/ncomms12067#ref-CR40). An additional auxiliary plane wave basis set with a 500-Ry cutoff was used to calculate the electrostatic terms. The GGA+U scheme was used to provide more accurate electronic structure for the localized d-orbitals. The Hubbard parameter (U–J) of 3.5 eV was taken for the Fe 3d states, which results in a work function of 5.32 eV, in good agreement with that obtained by Pentcheva et al.[28](https://www.nature.com/articles/ncomms12067#ref-CR28) Owing to large supercell simulations, the Γ-point approximation was used for the Brillouin zone integration.
+
+Computational models
+
+To study Tc incorporation in magnetite with and without dopants, we used a 2 × 2 × 2 supercell in all simulations to minimize periodic images. Optimization of the bulk structure of magnetite had a cell parameter of 8.391 Å, which agrees well with experimental data (8.390 Å (ref. [41](https://www.nature.com/articles/ncomms12067#ref-CR41))). Using this optimized cell parameter, we constructed a magnetite(001) surface model terminated at an octahedral Fe sublattice, since it is known to be the most stable surface structure in magnetite. A more recent surface model was also considered[42](https://www.nature.com/articles/ncomms12067#ref-CR42), but was found not to have significant impact on the present problem, see SI. Our model system consisted of a symmetric slab with seven octahedral and six tetrahedral Fe sublattices (384 atoms) with a vacuum region of 12.5 Å between slabs. To study Tc incorporation, one surface octahedral Fe was replaced with Tc, followed by structural optimization. We also optimized a structure with one octahedral Fe in the third layer replaced by Tc. For the doping studies, we substituted a surface Fe atom with Co, Ni or Zn (∼1 wt%) at a lattice position close to Tc. In all simulations, we fixed the atomic positions of the four bottom atomic layers.
+
+AIMD simulations
+
+AIMD simulations were performed with and without Tc at 25 °C and with the dopants Co/Ni/Zn at 600 °C, with the Nosé–Hoover thermostat for NVT ensemble and a time step of 1.0 fs. Each simulation was equilibrated for at least 20–28 ps, and the last 10–12 ps of the trajectories was used for the analysis. Owing to the big computational cost of high-temperature simulations, we chose lower range of vitrification temperatures (600 °C), while experiments were performed at somewhat higher temperatures (∼700 °C).
 
 
 
