@@ -49,8 +49,14 @@ AIMD simulations
 AIMD simulations were performed with and without Tc at 25 °C and with the dopants Co/Ni/Zn at 600 °C, with the Nosé–Hoover thermostat for NVT ensemble and a time step of 1.0 fs. Each simulation was equilibrated for at least 20–28 ps, and the last 10–12 ps of the trajectories was used for the analysis. Owing to the big computational cost of high-temperature simulations, we chose lower range of vitrification temperatures (600 °C), while experiments were performed at somewhat higher temperatures (∼700 °C).
 
 
+### 4. Influence of Glass Composition on the Luminescence Mechanisms of CdSe Quantum-Dot-Doped Glasses
+
+- https://pubs.acs.org/doi/full/10.1021/acs.jpcc.1c04665
+
+We generated configurations of pristine sodium silicate glasses and, from those pristine glasses, created CdSe quantum-dot-doped silicate glasses, using a combination of classical force-field-based molecular dynamics (MD) and ab initio molecular dynamics (AIMD). The protocol followed here is adapted from that developed and validated in our previous work. [(13)](javascript:void(0);) The pristine QD was cut from the bulk structure and then relaxed to the lowest energy configuration. [(12)](javascript:void(0);) The detailed methodology involved in the generation of glass matrix and CdSe quantum-dot-doped glasses is presented in the [Supporting Information](https://pubs.acs.org/doi/suppl/10.1021/acs.jpcc.1c04665/suppl_file/jp1c04665_si_001.pdf).
 
 
+For each system, 500 configurations were selected at equal intervals from a 10 ps production run of ab initio molecular dynamics simulations. Among those, 50 configurations were picked to perform the calculation and analysis of the electronic structure of CdSe quantum-dot-doped glasses. We used the nonlocal PBE0-TC-LRC exchange-correlation functional with a cutoff radius of 2.0 Å. [(15)](javascript:void(0);) From previous work, the electronic structure calculations based on the generalized gradient approximation (GGA) or local density approximation (LDA) exchange-correlation functionals severely underestimated the HOMO–LUMO gap and long-range Coulombic interactions. [(16−18)](javascript:void(0);) The inclusion of the Hartree–Fock exchanges was found in the literature, to provide a more accurate description [(18,19)](javascript:void(0);) of the band gap. Moreover, the computational cost of nonlocal functional calculations can be reduced using the auxiliary density matrix method (ADMM) ([Table ](https://pubs.acs.org/doi/full/10.1021/acs.jpcc.1c04665#tbl1)[1](https://pubs.acs.org/doi/full/10.1021/acs.jpcc.1c04665#tbl1)). [(20)](javascript:void(0);)
 
 
 
