@@ -1,3 +1,10 @@
+# 1. 搜索关键词
+
+- GGA, PBE, CP2K
+
+
+# 2. 论文计算方法摘要
+
 ### 1. The mobility and solvation structure of a hydroxyl radical in a water nanodroplet: a Born–Oppenheimer molecular dynamics study
 
 - https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp01830b
