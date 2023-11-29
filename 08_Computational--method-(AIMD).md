@@ -83,7 +83,8 @@ We note that, the fixed volume approach for the melt-and-quench process will gen
 
 - https://doi.org/10.1016/j.molliq.2023.123088
 
-2. Simulation methods and experimental procedure
+
+Simulation methods and experimental procedure
 
 CP2K [[24]](https://www.sciencedirect.com/science/article/pii/S0167732223018949#b0120) /Quickstep [[25]](https://www.sciencedirect.com/science/article/pii/S0167732223018949#b0125) was used for first-principles molecular dynamics simulation in present study. The 3 s, 3p, 4 s electrons of Ca, 2 s, 2p electrons of O, 3 s, 3p electrons of Al, 2 s, 2p, 3 s electrons of Na, 1 s, 2 s electrons of Li, 5 s, 5p, 6 s electrons of Ba and 2 s, 2p, 3 s electrons of Mg were treated as valence. More simulation details had been described in previous work [[26]](https://www.sciencedirect.com/science/article/pii/S0167732223018949#b0130). In order to study the effect of alkaline oxides in aluminate slag, the atomic number and density of each sample was shown in [Table 1](https://www.sciencedirect.com/science/article/pii/S0167732223018949#t0005). Thereinto, AC, NAC, LAC, BAC, and MAC are abbreviations for Al2O3-CaO, Na2O-Al2O3-CaO, Li2O-Al2O3-CaO, BaO-Al2O3-CaO, and MgO-Al2O3-CaO, respectively. As shown in [Fig. 1](https://www.sciencedirect.com/science/article/pii/S0167732223018949#f0005), the simulation process includes four stages: mixing uniformity, cooling, computational density, and statistical analysis. At the end of the calculation, all frames during the final 6.15 ps data of Step 4 were statistically analyzed, and then calculate the average value of the results. In order to ensure the correct statistics of the atomic structure at the boundary, the atoms of the simulation results were expanded into a 3*3*3 supercell, and then the structure formed by the initial cell atoms and the supercell atoms was analyzed. Moreover, the data accounting for less than 1 % were ignored in the statistical process.
 
