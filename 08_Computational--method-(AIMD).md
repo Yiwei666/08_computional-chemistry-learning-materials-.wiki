@@ -217,3 +217,29 @@ In the work, we have calculated the reaction free energy profiles by combining A
 For comparison, the Gaussian 09 code[50](https://www.nature.com/articles/s41467-019-13509-3#ref-CR50) was also used for geometry optimization calculation of O2 dissociation on Au13. The PBE1PBE[51](https://www.nature.com/articles/s41467-019-13509-3#ref-CR51) functional was employed to optimize the geometries of Au-O2 complex. The aug-cc-pvtz[52](https://www.nature.com/articles/s41467-019-13509-3#ref-CR52) and Lanl2DZ[53](https://www.nature.com/articles/s41467-019-13509-3#ref-CR53) basis sets were employed for O atom and Au atom, respectively. During the structure optimization, all the atoms (Au and O atoms) were allowed to relax. The vibrational frequency calculations were carried out to identify the stationary points and transition states (TS) with zero and one imaginary frequency, respectively. The intrinsic reaction coordinate (IRC) calculation was also performed to verify that the transition state connects correctly to the expected minima.
 
 
+### 15. Two-dimensional monolayer salt nanostructures can spontaneously aggregate rather than dissolve in dilute aqueous solutions
+
+- https://www.nature.com/articles/s41467-021-25938-0
+
+Methods
+
+Classical molecular dynamics simulations
+
+The classical MD simulations were carried out using the GROMACS 4.5 package[59](https://www.nature.com/articles/s41467-021-25938-0#ref-CR59). The modeled systems consisted of aqueous ion solutions confined between two smooth walls (nanoslits). The ions were modeled using the Charmm27, Amber03, and OPLSAA force fields, to ensure that the results of the simulations were independent of the model employed. Water molecules were represented by the TIP4P[53](https://www.nature.com/articles/s41467-021-25938-0#ref-CR53), TIP3P[56](https://www.nature.com/articles/s41467-021-25938-0#ref-CR56), and SPC/E[57](https://www.nature.com/articles/s41467-021-25938-0#ref-CR57) models. The Lennard–Jones (L–J) and electrostatic parameters of the ion and water models were listed in Supplementary Table [1](https://www.nature.com/articles/s41467-021-25938-0#MOESM1). The solution–wall interactions were described by the L–J 10–4 potential function, corresponding to the integral of the L–J 12–6 potential of the graphene walls. Thus, a nanoslit with a width of 0.8 nm could accommodate one layer of aqueous solution at ambient pressure. Rigid graphene walls were also used to describe the ion–wall and water–wall interactions. The L–J parameters for carbon atoms were σc = 0.34 nm and εc = 0.3598 kJ/mol. Similar results from the simulations of solution confined between two graphene walls showed that the spontaneous formation of NaCl or LiCl nanostructures within confined water was not affected by the solution–wall interactions (as shown in Supplementary Fig. [10](https://www.nature.com/articles/s41467-021-25938-0#MOESM1)).
+
+All MD simulations were performed in the constant lateral pressure and temperature (NPxyT) ensemble, with periodic boundary conditions in the lateral directions (x and y). The temperature and pressure were controlled by the Nosé–Hoover thermostat[60](https://www.nature.com/articles/s41467-021-25938-0#ref-CR60),[61](https://www.nature.com/articles/s41467-021-25938-0#ref-CR61) and Parrinello–Rahman barostat[62](https://www.nature.com/articles/s41467-021-25938-0#ref-CR62), respectively. A cutoff of 1 nm was used for the L–J interactions, and long-range electrostatic interactions were treated by the slab-adapted Ewald sum method[63](https://www.nature.com/articles/s41467-021-25938-0#ref-CR63).
+
+Free energy calculations
+
+Potential of mean force (PMF) profiles for different ion pairs were calculated using the umbrella sampling algorithm[64](https://www.nature.com/articles/s41467-021-25938-0#ref-CR64). The force constant adopted for the harmonic bias potential was 5000 kJ/(mol·nm), due to the strong interactions between cation and anion. The harmonic force was used to constrain the ions at distances of 0.15–1.0 nm, in increments of 0.01 or 0.1 nm to enhance the resolution and smoothness of the PMF. Each distance interval was sampled for 10 ns, and the data obtained from the last 5 ns were analyzed using the weighted histogram analysis method (WHAM)[65](https://www.nature.com/articles/s41467-021-25938-0#ref-CR65).
+
+Ab initio molecular dynamics simulations
+
+AIMD simulations were performed using the Quickstep module implemented in the CP2K package[58](https://www.nature.com/articles/s41467-021-25938-0#ref-CR58). Ion–valence electron interactions were represented by Goedecker–Teter–Hutter (GTH) pseudopotentials[66](https://www.nature.com/articles/s41467-021-25938-0#ref-CR66),[67](https://www.nature.com/articles/s41467-021-25938-0#ref-CR67). The GTH-valence double-zeta-polarized Gaussian basis combined with a plane-wave basis set (with an energy cutoff of 280 Ry) was selected for the AIMD simulations. The Gaussian and augmented plane wave (GAPW) scheme was applied to obtain well-converged forces for the Na+ ion[47](https://www.nature.com/articles/s41467-021-25938-0#ref-CR47),[68](https://www.nature.com/articles/s41467-021-25938-0#ref-CR68). The BLYP exchange–correlation functional was used together with the Grimme dispersion correction (D3)[69](https://www.nature.com/articles/s41467-021-25938-0#ref-CR69). A time step of 0.5 fs was used to ensure sufficient energy conservation for highly confined water systems. The temperature was maintained at 300 K in constant-temperature and constant-volume (NVT) AIMD simulations.
+
+
+
+
+
+
+
