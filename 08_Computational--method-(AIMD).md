@@ -257,5 +257,27 @@ Electronic-structure calculations
 The output glass structures at 0 K from the melt-and-quench simulations were used as input configurations, for the 30 315-atom and the 900-atom amorphous 225GST models, to further optimise their geometry, using DFT implemented in the CP2K code, and to calculate the electronic structures[60](https://www.nature.com/articles/s41467-019-10980-w#ref-CR60). The CP2K code uses a Gaussian basis set with an auxiliary plane-wave basis set[61](https://www.nature.com/articles/s41467-019-10980-w#ref-CR61). All atomic species were represented using a double-ζ valence-polarised Gaussian basis set[62](https://www.nature.com/articles/s41467-019-10980-w#ref-CR62) in conjunction with the Goedecker-Teter-Hutter pseudopotential[63](https://www.nature.com/articles/s41467-019-10980-w#ref-CR63). The plane-wave energy cutoff was set to 400 Ry. The atomic geometry of each glass model was optimised, and the electronic structure was calculated by using the non-local PBE0 functional, with a cutoff radius of 3 Å for the truncated Coulomb operator[64](https://www.nature.com/articles/s41467-019-10980-w#ref-CR64). The inclusion of the Hartree–Fock exchange provides an accurate description of the band gap and the localised defect states in our 225GST glass models, as was demonstrated in our previous work[65](https://www.nature.com/articles/s41467-019-10980-w#ref-CR65). The computational cost of hybrid-functional calculations can be reduced by using the auxiliary density-matrix method[66](https://www.nature.com/articles/s41467-019-10980-w#ref-CR66) (see Supplementary Note [11](https://www.nature.com/articles/s41467-019-10980-w#MOESM1) for details), as employed in previous modelling studies of amorphous materials[67](https://www.nature.com/articles/s41467-019-10980-w#ref-CR67),[68](https://www.nature.com/articles/s41467-019-10980-w#ref-CR68). The Broyden–Fletcher–Goldfarb–Shanno algorithm was applied in the geometry optimisations and the forces on atoms were minimised to within 0.023 eV/Å. Electron trapping was modelled by injecting an extra electron in the relaxed ground-state glass structure and minimising the energy with respect to the atomic coordinates. The same non-local functional, as well as the same set-up, were used for the geometry optimisations of the glass systems with the extra electron.
 
 
+### 17. Aging mechanisms in amorphous phase-change materials
 
+- https://www.nature.com/articles/ncomms8467
+
+Methods
+
+Computational details
+
+All the amorphous models contained 216 atoms and were generated with Perdew–Burke–Ernzerhof functionals based on the GGA[33](https://www.nature.com/articles/ncomms8467#ref-CR33) using QUICKSTEP[53](https://www.nature.com/articles/ncomms8467#ref-CR53), a mixed Gaussian and plane-wave code implemented in the CP2K suite of programs[32](https://www.nature.com/articles/ncomms8467#ref-CR32). The Kohn–Sham orbitals were expanded in a Gaussian basis set with triple/double-zeta plus polarization quality, whereas the electron density was expanded in plane waves with a cutoff of 300 Ry. Scalar-relativistic Goedecker–Teter–Hutter pseudopotentials[54](https://www.nature.com/articles/ncomms8467#ref-CR54) were employed. The Brillouin zone was sampled at the Gamma point only.
+
+The amorphous GeTe models produced under different chemical substitution conditions were further annealed with the vdW-DF2 functional[39](https://www.nature.com/articles/ncomms8467#ref-CR39) using PWSCF, a plane-wave code included in the Quantum Espresso package[55](https://www.nature.com/articles/ncomms8467#ref-CR55). In this case, LDA norm-conserving pseudopotentials (Perdew and Zunger[56](https://www.nature.com/articles/ncomms8467#ref-CR56)) were used with a 34 Ry cutoff energy for the kinetic energy. The molecular dynamics simulations were performed with a 3.84 fs time step and a Berendsen thermostat (relaxation time equal to 2.7 ps). The absorption spectra were computed using the turbo-Lanczos approach[48](https://www.nature.com/articles/ncomms8467#ref-CR48) with a total of 4,000 recursion coefficients.
+
+Amorphous models preparation is detailed in the [Supplementary Method 1](https://www.nature.com/articles/ncomms8467#MOESM1484).
+
+Photothermal deflection spectroscopy
+
+PDS is a highly sensitive technique to measure optical absorption (see [Supplementary Method 2](https://www.nature.com/articles/ncomms8467#MOESM1484))[57](https://www.nature.com/articles/ncomms8467#ref-CR57). PDS measurements on post-annealed and amorphous deposited phase-change films (sheet thickness d=200 nm) have been performed in cooperation with Reinhard Carius and Josef Klomfaß at the research center Jülich using a solid-state laser with a wavelength of λ=632 nm.
+
+Impedance spectroscopy
+
+Samples were prepared as a sandwich capacitor of 2 × 2 mm2 with multilayers (Au/Cr/Ti/TiN/GeTe/TiN/Ti/Au/Cr/glass substrate). The thickness of GeTe, the electrode (Au/Cr) and the antidiffusion layer (TiN/Ti) are 463, 105 and 27 nm, respectively. The electrodes were prepared by thermal evaporation and all other layers by DC magnetron sputter deposition.
+
+The electrical impedance was measured via the Electrical Transport Option in a Quantum Design Physical Property Measurement System at the frequencies of 0.5–186 Hz from 4 to 150 K. Samples were annealed in the PPMS at different temperatures for one hour each with a ramp of 8 K.m−1. Results are analysed with the equivalent circuit of a single paralleled RC model.
 
