@@ -281,3 +281,19 @@ Samples were prepared as a sandwich capacitor of 2 × 2 mm2 with multilayers (
 
 The electrical impedance was measured via the Electrical Transport Option in a Quantum Design Physical Property Measurement System at the frequencies of 0.5–186 Hz from 4 to 150 K. Samples were annealed in the PPMS at different temperatures for one hour each with a ramp of 8 K.m−1. Results are analysed with the equivalent circuit of a single paralleled RC model.
 
+
+### 18. Highly tunable β-relaxation enables the tailoring of crystallization in phase-change materials
+
+- https://www.nature.com/articles/s41467-022-35005-x
+
+AIMD simulations
+
+Ab initio molecular dynamics (AIMD) simulations of Ge15Sb85 based on density functional theory (DFT) were carried out with the second generation Car-Parrinello-like MD scheme developed by Kuehne et al.[68](https://www.nature.com/articles/s41467-022-35005-x#ref-CR68),[69](https://www.nature.com/articles/s41467-022-35005-x#ref-CR69) and implemented in the CP2K package[68](https://www.nature.com/articles/s41467-022-35005-x#ref-CR68),[69](https://www.nature.com/articles/s41467-022-35005-x#ref-CR69). Two minimization steps were performed for each MD step. We employed the friction coefficients γL = 4.0 × 10−4 fs−1 and γD = 3.5 × 10−5 fs−1 (where γD corresponds to the intrinsic dissipation[68](https://www.nature.com/articles/s41467-022-35005-x#ref-CR68),[69](https://www.nature.com/articles/s41467-022-35005-x#ref-CR69), whereas γL is the coefficient of the Langevin thermostat). The Kohn–Sham wave functions were expanded in a triple-zeta plus polarization Gaussian-type basis set, and the charge density was expanded in plane waves with a cutoff 300 Ry. Scalar-relativistic Goedecker pseudopotentials and the standard exchange correlation potential parameterized by Perdew, Bruke, and Ernzerhof (PBE) were used[70](https://www.nature.com/articles/s41467-022-35005-x#ref-CR70),[71](https://www.nature.com/articles/s41467-022-35005-x#ref-CR71). The Brillouin zone was sampled at the Γ point. 1080 atoms were placed in a cell with dimension of 32.283 Å × 32.283 Å × 32.283 Å, and the corresponding number density was: 0.0321 Å−3 (ref. [72](https://www.nature.com/articles/s41467-022-35005-x#ref-CR72)). The system was firstly randomized for 30 ps at 3000 K, followed by a subsequent equilibration for 30 ps at 1335 K. The melt-quenching model was obtained by quenching (3 K/ps) to 300 K. Note that this quenching rate is still rather faster than the experimental values. Re-annealed samples were obtained by equilibration at/re-heating to target temperatures (~458 K) for 500 k MD steps = 1 ns and 1 M MD steps = 2 ns. Finally, the system was re-quenched to ~285 K and equilibrated for 30 ps before further analysis. We computed the pair distribution functions g(r), and the structure factor S(q) was calculated from the partial distribution function by means of Fourier transform. The angular limited three-body correlation (ALTBC), which describes the probability of having a bond length r1 almost aligned with a bond length r2, was also computed from the AIMD trajectories (see Supplementary Fig. [13](https://www.nature.com/articles/s41467-022-35005-x#MOESM1)). More details can be found in ref. [72](https://www.nature.com/articles/s41467-022-35005-x#ref-CR72). We note that the increase in Peierls-like distortions is typically accompanied by increase in volume[73](https://www.nature.com/articles/s41467-022-35005-x#ref-CR73). However, combining the efficient 2nd-generation Car-Parrinello scheme with constant-pressure simulations poses technical challenges. Thus, AIMD was carried out with a constant-volume protocol. The fact that we do observe a sharpening of the ALTBC peaks in spite of the constant-volume “constraint” indicates that the reinforcement of the Peierls-like distortions is a genuine effect.
+
+
+
+
+
+
+
+
