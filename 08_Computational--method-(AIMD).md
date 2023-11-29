@@ -79,9 +79,9 @@ The glass structures were generated using a melt-and-quench approach. The canoni
 
 We note that, the fixed volume approach for the melt-and-quench process will generate glass structure with high final pressure in the cell. However, this residual pressure does not affect the quality of the calculations, as relaxation of the cell results in almost no difference in the final glass volume for both compositions (see Tables S1 and S2, ESI[†](https://pubs.rsc.org/en/content/articlehtml/2016/cp/c6cp03076a#fn1)).
 
-### 6. 
+### 6. Effect of alkaline oxides on aluminate slag structure by first principles calculation
 
-- 
+- https://doi.org/10.1016/j.molliq.2023.123088
 
 2. Simulation methods and experimental procedure
 
