@@ -19,7 +19,6 @@ The strategy for quantifying the contribution of trace elements at the interface
 
 - https://www.sciencedirect.com/science/article/pii/S0925838821044182
 
-Highlights
 •
 AIMD method is used to calculate structure and charge information of the liquid slag.
 
@@ -30,10 +29,21 @@ The stable state and environmental information of sulfur in liquid silicate is o
 The desulfurization mechanism of the two systems was elucidated based on charge analysis.
 
 
-### 3. 
+### 3. Structural characteristics of liquid iron with various carbon contents based on atomic simulation
 
-- 
+- https://doi.org/10.1016/j.molliq.2021.116957
 
+•
+The [EAM](https://www.sciencedirect.com/topics/physics-and-astronomy/embedded-atom-method) potential is suitable for characterizing the microstructure of liquid Fe-C alloy, while MEAM is not.
+
+•
+EAM potential could accurately predict the melting point of liquid Fe-C alloy.
+
+•
+Increased carbon content helps to increase the complexity of the liquid Fe-C alloy microstructure.
+
+•
+The transformation of Fe4C units to [cementite](https://www.sciencedirect.com/topics/physics-and-astronomy/cementite) promotes viscosity increase.
 
 
 
