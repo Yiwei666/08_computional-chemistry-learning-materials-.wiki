@@ -47,51 +47,136 @@ The transformation of Fe4C units to [cementite](https://www.sciencedirect.com/to
 
 
 
-### 4. 
+### 4. First-principles study on microstructure of CaO-Al2O3-B2O3 slag
 
-- 
+- https://doi.org/10.1016/j.molliq.2022.120738
 
+•
+With the increase of C/A, the proportion of Of and Onb increased, and the proportion of Ob and Ot decreased.
 
+•
+Ca and O existed in the form of [ionic bond](https://www.sciencedirect.com/topics/chemistry/ionic-bonding), and B and Al connected with O formed charge-transfer bond.
 
-
-### 5. 
-
-- 
-
-
-
-
-### 6. 
-
-- 
+•
+From the Bader charge, the [oxygen ion](https://www.sciencedirect.com/topics/chemistry/oxygen-ion) charge from low to high was Onb < Ob < Ot.
 
 
 
+### 5. Effect of alkaline oxides on aluminate slag structure by first principles calculation
+
+- https://doi.org/10.1016/j.molliq.2023.123088
+
+•
+With alkaline oxides adding, the proportion of [CN](https://www.sciencedirect.com/topics/chemistry/coordination-number) for Al were AC > MAC > LAC > BAC > NAC.
+
+•
+The [depolymerization](https://www.sciencedirect.com/topics/chemistry/depolymerization) ability of alkaline cations was ranked as NAC > BAC > MAC > LAC.
+
+•
+The charge compensation ability of alkaline cations was ranked as Na+ > Li+ > Ba2+ > Mg2+.
+
+•
+A small number of electrons were localized between O atoms, which surrounded Al to form a closed structure.
 
 
-### 7. 
+### 6. The FLiNaK-CeF3 molten mixture: A comprehensive structure examination by means of ab initio molecular dynamics
 
-- 
+- https://doi.org/10.1016/j.molliq.2022.119400
 
+•
+The FLiNaK-CeF3 melt was simulated within ab initio [molecular dynamics](https://www.sciencedirect.com/topics/chemistry/molecular-dynamics).
 
+•
+Cerium is surrounded by 7 (57% of cases), 8 (28%) or 6 (11%) fluorines.
 
+•
+The mean lifetime of Ce-F pairs is 4.3 picoseconds.
 
-
-### 8. 
-
-- 
-
-
-
-
-### 9. 
-
-- 
+•
+The melt does not contain long-lived complex ions.
 
 
 
+### 7. Ab-initio simulation studies of chromium solvation in molten fluoride salts
 
-### 10. 
+- https://doi.org/10.1016/j.molliq.2021.116351
 
-- 
+
+•
+Ab-initio [molecular dynamics](https://www.sciencedirect.com/topics/chemistry/molecular-dynamics) studies of 2KF-NaF, 2LiF–BeF2, 3LiF-AlF3 structure.
+
+•
+Ab-initio molecular dynamics used to study [solvation](https://www.sciencedirect.com/topics/chemistry/solvation) of Cr0, Cr2+, Cr3+.
+
+•
+Cr is solvated dissociated F- and within [oligomer](https://www.sciencedirect.com/topics/chemistry/oligomer) structures linked by bridging F-.
+
+•
+Observed direct bonding between neutral Cr and specific solvent cations.
+
+•
+Dissociated F- concentration likely too simple a metric for assessing Cr solvation.
+
+
+### 8. Ab-Initio molecular dynamics simulations of binary NaCl-ThCl4 and ternary NaCl-ThCl4-UCl3 molten salts
+
+- https://doi.org/10.1016/j.molliq.2023.122347
+
+•
+NaCl-ThCl4 and NaCl-ThCl4-UCl3 [molten salts](https://www.sciencedirect.com/topics/physics-and-astronomy/molten-salts) are studied using ab-initio [molecular dynamic simulations](https://www.sciencedirect.com/topics/chemistry/molecular-dynamics) (AIMD)
+
+•
+The mixing energy of NaCl-ThCl4 exhibits a minimum around the [composition](https://www.sciencedirect.com/topics/chemistry/phase-composition) at ∼ 30% of ThCl4, regardless of the temperature.
+
+•
+The density and [heat capacity](https://www.sciencedirect.com/topics/chemistry/debye-temperature) heatmaps of NaCl-ThCl4-UCl3 are obtained for the first time.
+
+•
+The excess density and the mixing energy of NaCl-ThCl4-UCl3 are fitted using the Redlich-Kister expansion.
+
+•
+The [thermophysical properties](https://www.sciencedirect.com/topics/physics-and-astronomy/thermophysical-properties) are correlated to the [coordination chemistry](https://www.sciencedirect.com/topics/chemistry/coordination-chemistry) of the salts.
+
+
+### 9. Ab initio molecular dynamics assessment of thermodynamic and transport properties in (K,Li)Cl and (K, Na)Cl molten salt mixtures
+
+- https://doi.org/10.1016/j.molliq.2020.115262
+
+•
+Ab initio molecular dynamics simulations of systems of 512 atoms were carried out.
+
+•
+The charges of ions depend on the temperature and the molten salt composition.
+
+•
+The electrical conductivity shows considerable deviations from additivity.
+
+•
+The mixing in molten salt mixtures is mainly driven by entropy.
+
+
+### 10. Actinides in complex reactive media: A combined ab initio molecular dynamics and machine learning analytics study of transuranic ions in molten salts
+
+- https://doi.org/10.1016/j.molliq.2022.120115
+
+•
+Ab initio [molecular dynamics simulations](https://www.sciencedirect.com/topics/chemistry/molecular-dynamics) of five [actinide](https://www.sciencedirect.com/topics/chemistry/actinoid-atom) [ions in](https://www.sciencedirect.com/topics/chemistry/indium-ion) two [molten salts](https://www.sciencedirect.com/topics/physics-and-astronomy/molten-salts) were carried out.
+
+•
+The number of f electrons clearly affects the electronic properties of actinides.
+
+•
+However, the number of f electrons does not really impact the local structure of actinides.
+
+•
+Machine learned classification models can distinguish atomic environments of actinides.
+
+
+
+
+
+
+
+
+
 
