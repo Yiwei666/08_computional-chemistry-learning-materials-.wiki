@@ -5,7 +5,7 @@
   - 
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20231225-110059.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20231225-110059.png" alt="Image Description" width="900">
 </p>
 
 
