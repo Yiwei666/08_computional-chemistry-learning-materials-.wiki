@@ -9,6 +9,20 @@
 </p>
 
 
+- 分子液体部分参考文献格式如下所示
+
+```
+[1] M. Zhang, Y. Li, Breaking of Henry’s law for sulfide liquid–basaltic melt partitioning of Pt and Pd, Nat. Commun. 12 (2021) 5994.
+[2] M. W. Schmidt, J. A. D. Connolly, D. Günther, M. Bogaerts, Element Partitioning: The Role of Melt Structure and Composition, Science 312 (2006) 1646-1650.
+[3] J. Blundy, B. Wood, Prediction of crystal–melt partition coefficients from elastic moduli, Nature 372 (1994) 452-454.
+[4] X. Lu, T. Miki, O. Takeda, H.M. Zhu, T. Nagasaka, Thermodynamic criteria of the end-of-life silicon wafers refining for closing the recycling loop of photovoltaic panels, Sci Technol Adv Mater. 20 (2019) 813-825.
+[5] B. K. Reck, T. E. Graedel, Challenges in Metal Recycling, Science 337 (2012) 690-695.
+[6] M. D. Johnston, M. Barati, Distribution of impurity elements in slag–silicon equilibria for oxidative refining of metallurgical silicon for solar cell applications, Sol. Energy Mater Sol. Cells. 94 (2010) 2085-2090. 
+[7] A. Ouadi, O. Klimchuk, C. Gaillarda, I. Billard, Solvent extraction of U(vi) by task specific ionic liquids bearing phosphoryl groups, Green Chem. 9 (2007) 1160-1162.
+
+```
+
+
 - 人名参考：AASRI Procedia
   - 在线引文生成工具：https://www.bibme.org/aasri-procedia/journal-citation
 
