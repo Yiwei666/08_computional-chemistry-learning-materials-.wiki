@@ -1,10 +1,10 @@
 # 1. Journal of molecular liquids 参考文献格式
 
 1. 分子液体参考文献格式
-  - 名字缩写，名在前，姓在后，列出所有作者，最后一个作者和论文题目用`逗号`分隔
-  - 论文题目和期刊名采用`逗号`分隔
-  - 期刊名采用缩写，期刊名和卷采用`空格`分隔，如：`Science 312 (2006) 1646-1650.`
-  - 卷（年）页码范围，三者之间采用空格分隔，最后结尾是一个点，例如：`94 (2010) 2085-2090.`
+   - 名字缩写，名在前，姓在后，列出所有作者，最后一个作者和论文题目用`逗号`分隔
+   - 论文题目和期刊名采用`逗号`分隔
+   - 期刊名采用缩写，期刊名和卷采用`空格`分隔，如：`Science 312 (2006) 1646-1650.`
+   - 卷（年）页码范围，三者之间采用空格分隔，最后结尾是一个点，例如：`94 (2010) 2085-2090.`
 
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 
 3. 人名参考：AASRI Procedia
-  - 在线引文生成工具：https://www.bibme.org/aasri-procedia/journal-citation
+   - 在线引文生成工具：https://www.bibme.org/aasri-procedia/journal-citation
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20231225-105353.png" alt="Image Description" width="700">
