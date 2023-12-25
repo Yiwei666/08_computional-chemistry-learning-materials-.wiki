@@ -1,15 +1,17 @@
 # 1. Journal of molecular liquids 参考文献格式
 
-- 分子液体参考文献格式
-  - 名字缩写，名在前，姓在后，列出所有作者，最后一个作者和论文题目用逗号分隔
-  - 
+1. 分子液体参考文献格式
+  - 名字缩写，名在前，姓在后，列出所有作者，最后一个作者和论文题目用`逗号`分隔
+  - 论文题目和期刊名采用`逗号`分隔
+  - 期刊名采用缩写，期刊名和卷采用`空格`分隔
+  - 卷（年）页码范围
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20231225-110059.png" alt="Image Description" width="900">
 </p>
 
 
-- 分子液体部分参考文献格式如下所示
+2. 分子液体部分参考文献格式如下所示
 
 ```
 [1] M. Zhang, Y. Li, Breaking of Henry’s law for sulfide liquid–basaltic melt partitioning of Pt and Pd, Nat. Commun. 12 (2021) 5994.
@@ -23,7 +25,7 @@
 ```
 
 
-- 人名参考：AASRI Procedia
+3. 人名参考：AASRI Procedia
   - 在线引文生成工具：https://www.bibme.org/aasri-procedia/journal-citation
 
 <p align="center">
