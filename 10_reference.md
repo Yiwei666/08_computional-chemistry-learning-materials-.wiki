@@ -40,6 +40,12 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20231226-111831.png" alt="Image Description" width="700">
 </p>
 
+   - [semanticscholar](https://www.semanticscholar.org/)
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20231226-215226.png" alt="Image Description" width="700">
+</p>
+
 5. 常见引文格式
 
 | 引文格式            | 描述                                                                                           |
