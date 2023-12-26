@@ -33,4 +33,13 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20231225-105353.png" alt="Image Description" width="700">
 </p>
 
+4. 导出参考文献：
+   - NIH，美国国立卫生研究院（National Institutes of Health）： https://pubmed.ncbi.nlm.nih.gov/
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20231226-111831.png" alt="Image Description" width="700">
+</p>
+
+
+
 
