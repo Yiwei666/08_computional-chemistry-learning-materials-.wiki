@@ -1,3 +1,27 @@
+# 1. highlights 格式要求
+
+### 1. ELSEVIER 要求
+
+Highlights are three to five (three to four for Cell Press articles) bullet points that help increase the discoverability of your article via search engines. These bullet points should capture the novel results of your research as well as new methods that were used during the study (if any). Think of them as the "elevator pitch" of your article. Please include terms that you know your readers will be looking for online. Don't try to capture all ideas, concepts or conclusions as highlights are meant to be short: 85 characters or fewer, including spaces.
+
+Highlights offer your paper a considerable advantage in the online world, as they ensure that search engines pick up your article and match it to the right audience. (Nowadays, machines read your work just as often as humans do!). Highlights have been proven to widen the reach of your work and help to ensure that your article is brought to the attention of interested colleagues, both inside and outside your usual research community. Apart from a wider distribution of your research, we hope that this will also lead to new collaborations and help accelerate the pace of science.            
+
+
+这一段的意思是，研究亮点是三到五个（Cell Press 文章为三到四个）简要陈述，有助于通过搜索引擎提高文章的可发现性。这些要点应该捕捉到你研究的新颖结果以及研究中使用的新方法（如果有的话）。将它们看作文章的“电梯推介”，请包含你知道读者在网上可能搜索的术语。不要试图涵盖所有的想法、概念或结论，因为亮点应该简短：包括空格在内不超过 85 个字符。
+
+在在线世界中，亮点为你的论文提供了相当大的优势，因为它们确保搜索引擎能够捕捉到你的文章并将其匹配到正确的受众。现在，机器阅读你的作品的频率与人类几乎相同！亮点已被证明可以扩大你的研究影响力，并有助于确保你的文章引起感兴趣的同行的注意，无论是在你通常的研究社区内还是外部。除了研究更广泛的传播之外，我们希望这也能促成新的合作，加速科学的进展。
+
+
+### 2. 分子液体要求
+
+Highlights are optional yet highly encouraged for this journal, as they increase the discoverability of your article via search engines. They consist of a short collection of bullet points that capture the novel results of your research as well as new methods that were used during the study (if any). Highlights should be submitted in a separate editable file in the online submission system. Please use 'Highlights' in the file name and include 3 to 5 bullet points (maximum 125 characters including spaces, or 20 words per bullet point). See https://www.elsevier.com/highlights for examples.   
+
+摘要是该期刊可选但强烈鼓励的，因为它们可以通过搜索引擎提高文章的可发现性。摘要包括一组简短的要点，概括了你的研究的新颖结果以及研究中使用的新方法（如果有的话）。摘要应该以一个单独的可编辑文件提交到在线投稿系统中。请在文件名中使用“Highlights”，并包含 3 到 5 个要点（每个要点最多 125 个字符，包括空格，或每个要点最多 20 个字）。有关示例，请参阅 https://www.elsevier.com/highlights。
+
+
+
+# 2. 示例
+
 ### 1. Partition model for trace elements between liquid metal and silicate melts involving the interfacial transition structure: An exploratory two-phase first-principles molecular dynamics study
 
 - https://doi.org/10.1016/j.molliq.2022.120048
