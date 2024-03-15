@@ -7,7 +7,7 @@ Welcome to the 08_computional-chemistry-learning-materials- wiki!
 - Electron localization function
 
 
-# 相关链接
+# Github page 相关链接
 
 **1. 论文写作**
 
