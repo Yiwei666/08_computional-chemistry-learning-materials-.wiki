@@ -12,9 +12,14 @@
 
 - 网址：https://service.elsevier.com/app/home/supporthub/publishing/
 
-可以发邮件、chat和打电话
+- 可以发邮件、chat和打电话
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240328-220448.png" alt="Image Description" width="700">
 </p>
 
+- 发邮件页面
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240328-220727.png" alt="Image Description" width="700">
+</p>
