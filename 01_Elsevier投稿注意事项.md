@@ -8,4 +8,11 @@
 
 该页面还可以查看 `Decision Letter`
 
-2. 
+2. 客服页面[Journal Article Publishing Support Center](https://service.elsevier.com/app/home/supporthub/publishing/)
+
+网址：https://service.elsevier.com/app/home/supporthub/publishing/
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240328-220448.png" alt="Image Description" width="700">
+</p>
+
