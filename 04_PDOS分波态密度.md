@@ -60,7 +60,11 @@
 </p>
 
 
+9. 假如我用从头算分子动力学模拟1823 K 的硅酸盐熔体结构，将其中一帧平衡结构用于电子结构计算，并获取PDOS，请问这个时候的电子结构计算是基于绝对零度计算的吗？
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240329-175132.png" alt="Image Description" width="700">
+</p>
 
 
 
