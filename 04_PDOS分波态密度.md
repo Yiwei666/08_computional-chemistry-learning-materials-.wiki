@@ -46,3 +46,25 @@
 </p>
 
 
+7. 费米子的分布与费米能级之间是否有联系？
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240329-173821.png" alt="Image Description" width="700">
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
