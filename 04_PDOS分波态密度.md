@@ -25,9 +25,18 @@
 </p>
 
 
+4. 在费米能级处，形成金属键和共价键的电子轨道重叠有什么共同点和区别呢？
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240329-173000.png" alt="Image Description" width="700">
+</p>
 
 
+5. 在远离费米能级处的地方（比如 -15 eV 或 15 eV 处），也会出现电子轨道的重叠，这种电子轨道重叠对于判断成键没有意义的话，那么这种轨道重叠能说明什么问题呢
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240329-173138.png" alt="Image Description" width="700">
+</p>
 
 
 
