@@ -18,7 +18,11 @@
 </p>
 
 
+3. 如果形成的是离子键的话，费米能级处是否会有原子轨道的重叠呢
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240329-172805.png" alt="Image Description" width="700">
+</p>
 
 
 
