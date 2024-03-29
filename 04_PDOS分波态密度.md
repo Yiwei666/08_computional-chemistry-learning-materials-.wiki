@@ -7,3 +7,25 @@
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240329-171904.png" alt="Image Description" width="700">
 </p>
+
+
+2. 为什么主要选择费米能级附近的呢，而不是远离费米能级处，比如 -15 eV 或者 15 eV处呢
+
+“较低能级的电子态通常都已被填充，对成键贡献较小” 这句话中，为什么被填充的电子态对成键的贡献比较小呢
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240329-172520.png" alt="Image Description" width="700">
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
