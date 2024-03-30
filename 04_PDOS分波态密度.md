@@ -67,7 +67,11 @@
 </p>
 
 
+10. 如何基于费米狄拉克分布来说明当接近绝对零度时，电子占据费米能级以下部分
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240330-202534.png" alt="Image Description" width="700">
+</p>
 
 
 
