@@ -74,7 +74,11 @@
 </p>
 
 
+11. 对于一个晶体结构，随着环境温度增加，结构不变的条件下，其能能量会增加吗？以何种形式体现呢？
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240331-120915.png" alt="Image Description" width="700">
+</p>
 
 
 
