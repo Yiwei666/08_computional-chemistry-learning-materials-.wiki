@@ -81,7 +81,7 @@
 </p>
 
 
-12. 在统计力学中，统计分布有哪些，适用于那些场景？
+12. 在统计力学中，统计分布有哪些，适用于哪些场景？
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240331-121727.png" alt="Image Description" width="700">
